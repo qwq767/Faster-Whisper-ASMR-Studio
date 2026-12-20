@@ -1,0 +1,284 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Faster-Whisper-ASMR-Studio" Width="1120" Height="866" MinWidth="780" MinHeight="556" Background="#F4F5FB" WindowStartupLocation="CenterScreen" FontFamily="Microsoft YaHei UI" FontSize="14" Foreground="#232340" UseLayoutRounding="True" TextOptions.TextFormattingMode="Ideal" TextOptions.TextRenderingMode="Grayscale">
+<Window.Resources>
+ <SolidColorBrush x:Key="V" Color="#6753DC"/><SolidColorBrush x:Key="Muted" Color="#777B96"/>
+ <LinearGradientBrush x:Key="Brand" StartPoint="0,0" EndPoint="1,1"><GradientStop Offset="0" Color="#8D73FC"/><GradientStop Offset=".68" Color="#6B52E6"/><GradientStop Offset="1" Color="#5940C7"/></LinearGradientBrush>
+ <Style x:Key="Card" TargetType="Border"><Setter Property="CornerRadius" Value="18"/><Setter Property="Background" Value="White"/><Setter Property="BorderBrush" Value="#E5E6F0"/><Setter Property="BorderThickness" Value="1"/><Setter Property="Padding" Value="23,21"/></Style>
+ <Style TargetType="Button"><Setter Property="Background" Value="#FFFFFF"/><Setter Property="Foreground" Value="#414260"/><Setter Property="BorderThickness" Value="1"/><Setter Property="BorderBrush" Value="#DEE0EE"/><Setter Property="FontSize" Value="13"/><Setter Property="Cursor" Value="Hand"/><Setter Property="Padding" Value="14,8"/><Setter Property="MinHeight" Value="34"/>
+ <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button"><Border x:Name="b" CornerRadius="9" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" Padding="{TemplateBinding Padding}"><ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" RecognizesAccessKey="True"/></Border>
+ <ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter TargetName="b" Property="BorderBrush" Value="#9284F1"/><Setter TargetName="b" Property="Opacity" Value=".83"/></Trigger><Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="b" Property="BorderBrush" Value="#624CD8"/></Trigger><Trigger Property="IsPressed" Value="True"><Setter TargetName="b" Property="Opacity" Value=".65"/></Trigger><Trigger Property="IsEnabled" Value="False"><Setter TargetName="b" Property="Opacity" Value=".46"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter></Style>
+ <Style x:Key="Plain" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}"><Setter Property="BorderBrush" Value="Transparent"/><Setter Property="Background" Value="Transparent"/><Setter Property="Foreground" Value="#626484"/><Setter Property="Padding" Value="7,5"/></Style>
+ <Style x:Key="Primary" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}"><Setter Property="Background" Value="{StaticResource Brand}"/><Setter Property="Foreground" Value="White"/><Setter Property="BorderBrush" Value="Transparent"/><Setter Property="FontWeight" Value="SemiBold"/><Setter Property="FontSize" Value="15"/></Style>
+ <Style TargetType="RadioButton"><Setter Property="Cursor" Value="Hand"/><Setter Property="BorderBrush" Value="#E3E4F0"/><Setter Property="Background" Value="White"/><Setter Property="Foreground" Value="#41425E"/><Setter Property="FontSize" Value="14"/><Setter Property="Template"><Setter.Value><ControlTemplate TargetType="RadioButton"><Border x:Name="modeBorder" CornerRadius="11" BorderThickness="1.2" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" Padding="13,9">
+ <Grid><ContentPresenter VerticalAlignment="Center"/><Grid Height="15" Width="15" VerticalAlignment="Top" HorizontalAlignment="Right" Margin="0,2,0,0"><Ellipse Stroke="#D4D5E5" StrokeThickness="1.3"/><Grid x:Name="chosen" Visibility="Hidden"><Ellipse Fill="#6953E2"/><Path Stroke="White" StrokeThickness="1.7" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Data="M4,7 L6.5,10 11,5"/></Grid></Grid></Grid>
+ </Border><ControlTemplate.Triggers>
+ <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="modeBorder" Property="BorderBrush" Value="#A896F7"/></Trigger>
+ <Trigger Property="IsChecked" Value="True"><Setter TargetName="chosen" Property="Visibility" Value="Visible"/><Setter TargetName="modeBorder" Property="Background" Value="#F4F1FF"/><Setter TargetName="modeBorder" Property="BorderBrush" Value="#8371EA"/><Setter Property="Foreground" Value="#5F49D2"/></Trigger>
+ <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value=".67"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter></Style>
+ <Style TargetType="CheckBox"><Setter Property="Cursor" Value="Hand"/><Setter Property="Foreground" Value="#565977"/><Setter Property="FontSize" Value="13"/><Setter Property="Template"><Setter.Value><ControlTemplate TargetType="CheckBox"><StackPanel Orientation="Horizontal"><Border x:Name="box" Width="16" Height="16" CornerRadius="5" BorderBrush="#C8CBE0" BorderThickness="1.2" Background="White" Margin="0,0,7,0"><Path x:Name="tick" Visibility="Hidden" Stroke="White" StrokeThickness="1.7" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Data="M3,6.5 L5.5,9.5 10.5,4"/></Border><ContentPresenter VerticalAlignment="Center"/></StackPanel><ControlTemplate.Triggers><Trigger Property="IsChecked" Value="True"><Setter TargetName="box" Property="Background" Value="#6D55DF"/><Setter TargetName="box" Property="BorderBrush" Value="#6D55DF"/><Setter TargetName="tick" Property="Visibility" Value="Visible"/></Trigger><Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value=".45"/></Trigger><Trigger Property="IsMouseOver" Value="True"><Setter TargetName="box" Property="BorderBrush" Value="#7866DC"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter></Style>
+ <Style x:Key="Title" TargetType="TextBlock"><Setter Property="FontSize" Value="18"/><Setter Property="FontWeight" Value="SemiBold"/><Setter Property="VerticalAlignment" Value="Center"/></Style>
+ <Style x:Key="Hint" TargetType="TextBlock"><Setter Property="FontSize" Value="12"/><Setter Property="Foreground" Value="{StaticResource Muted}"/><Setter Property="VerticalAlignment" Value="Center"/></Style>
+ <Style x:Key="Glyph" TargetType="TextBlock"><Setter Property="FontFamily" Value="Segoe MDL2 Assets"/><Setter Property="FontSize" Value="15"/><Setter Property="VerticalAlignment" Value="Center"/><Setter Property="Margin" Value="0,0,7,0"/></Style>
+ <Style x:Key="ModeDetail" TargetType="TextBlock" BasedOn="{StaticResource Hint}"><Setter Property="Margin" Value="0,3,0,0"/></Style>
+</Window.Resources>
+<Viewbox x:Name="Fit" Stretch="Uniform" StretchDirection="DownOnly">
+<Grid x:Name="CanvasRoot" Width="1104" Height="826" Background="#F4F5FB" AllowDrop="True">
+<Grid.RowDefinitions><RowDefinition Height="83"/><RowDefinition Height="*"/><RowDefinition Height="249"/></Grid.RowDefinitions>
+<Grid Name="Night" Grid.RowSpan="3" IsHitTestVisible="False" ClipToBounds="True" Visibility="Collapsed">
+ <Grid.Background><LinearGradientBrush StartPoint=".05,0" EndPoint=".88,1"><GradientStop Color="#0B1432" Offset="0"/><GradientStop Color="#263465" Offset=".45"/><GradientStop Color="#534081" Offset=".77"/><GradientStop Color="#171C41" Offset="1"/></LinearGradientBrush></Grid.Background>
+ <Rectangle><Rectangle.Fill><RadialGradientBrush Center=".6,.05" GradientOrigin=".6,.05" RadiusX=".48" RadiusY=".52"><GradientStop Color="#725E60E3" Offset="0"/><GradientStop Color="#005154CD" Offset="1"/></RadialGradientBrush></Rectangle.Fill></Rectangle>
+ <Rectangle><Rectangle.Fill><RadialGradientBrush Center=".12,.85" GradientOrigin=".12,.85" RadiusX=".48" RadiusY=".48"><GradientStop Color="#903AABC3" Offset="0"/><GradientStop Color="#002956A3" Offset="1"/></RadialGradientBrush></Rectangle.Fill></Rectangle>
+ <Grid Name="NightStars"/>
+</Grid>
+<Border Name="Wall" Grid.RowSpan="3" IsHitTestVisible="False" ClipToBounds="True"/>
+<Border Name="HeaderWash" IsHitTestVisible="False" Background="#E7FFFFFF" Visibility="Collapsed" Margin="0,0,0,11"/>
+<Grid Margin="30,0">
+ <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+ <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+  <Border Background="{StaticResource Brand}" Width="43" Height="43" CornerRadius="14"><Path Data="M8.5,19 L8.5,24 M15,14 L15,29 M21.5,9 L21.5,34 M28,15 L28,28 M34.5,19 L34.5,24" Stroke="White" StrokeThickness="3.3" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/></Border>
+  <TextBlock Name="StudioBrand" Text="Faster-Whisper-ASMR-Studio" FontFamily="Segoe UI" FontSize="21" FontWeight="SemiBold" VerticalAlignment="Center" Margin="13,0,0,0"/>
+ </StackPanel>
+ <Border Grid.Column="1" Name="CreditBox" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="14,0" Visibility="Collapsed" CornerRadius="7" Padding="9,4" Background="#BCFFFFFF">
+  <TextBlock Name="Credit" Foreground="#665E86" FontSize="12" MaxWidth="157" TextTrimming="CharacterEllipsis"/></Border>
+ <Border Grid.Column="2" Name="QuickBar" CornerRadius="18" Padding="10,4" VerticalAlignment="Center"><StackPanel Orientation="Horizontal">
+   <Border Background="#E5F5EF" CornerRadius="14" Padding="11,5" VerticalAlignment="Center"><StackPanel Orientation="Horizontal"><Ellipse Fill="#2DA68B" Width="7" Height="7" Margin="0,0,7,0"/><TextBlock Text="本地推理" FontSize="12" Foreground="#237964"/></StackPanel></Border>
+   <Border Width="1" Height="19" Background="#DADCE8" Margin="13,0,8,0"/>
+   <Button Name="BgSettings" Style="{StaticResource Plain}" ToolTip="动态星空、静态星空、素色或自定义图片"><StackPanel Orientation="Horizontal"><Viewbox Width="16" Height="16" Margin="0,0,7,0"><Canvas Width="24" Height="24"><Path Data="M3 4H21V20H3Z M3 16L9 10L15 16L18 13L21 16 M15 8H16" Stroke="#656784" StrokeThickness="1.8" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/></Canvas></Viewbox><TextBlock Text="背景"/></StackPanel></Button>
+   <Button Name="Check" Style="{StaticResource Plain}" ToolTip="检查本地模型、显卡、CPU 和依赖，不下载"><StackPanel Orientation="Horizontal"><Viewbox Width="15" Height="15" Margin="0,0,7,0" VerticalAlignment="Center"><Canvas Width="24" Height="24"><Path Data="M3 4h18v14h-18z M7 11h2l2 -4 3 8 2 -4h2 M9 21h6" Stroke="#656784" StrokeThickness="1.85" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/></Canvas></Viewbox><TextBlock Text="环境检测"/></StackPanel></Button>
+   <Button Name="Setup" Style="{StaticResource Plain}" Margin="7,0,0,0" ToolTip="校验安装并修复依赖及 P75 模型"><StackPanel Orientation="Horizontal"><Viewbox Width="15" Height="15" Margin="0,0,7,0" VerticalAlignment="Center"><Canvas Width="24" Height="24"><Path Data="M9 5 L10 2 H14 L15 5 18 6 21 5 23 9 20 11 V13 L23 15 21 19 18 18 15 19 14 22 H10 L9 19 6 18 3 19 1 15 4 13 V11 L1 9 3 5 6 6 Z M15 12 A3 3 0 1 1 9 12 A3 3 0 1 1 15 12" Stroke="#656784" StrokeThickness="1.85" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/></Canvas></Viewbox><TextBlock Text="配置与修复"/></StackPanel></Button>
+ </StackPanel></Border>
+</Grid>
+<Grid Grid.Row="1" Margin="28,0"><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="18"/><ColumnDefinition Width="358"/></Grid.ColumnDefinitions>
+<Border Style="{StaticResource Card}" x:Name="FilesCard">
+ <Grid><Grid.RowDefinitions><RowDefinition Height="40"/><RowDefinition Height="*"/><RowDefinition Height="26"/></Grid.RowDefinitions>
+ <StackPanel Orientation="Horizontal"><TextBlock Style="{StaticResource Title}" Text="音轨队列"/><Border CornerRadius="8" Background="#F0EEFF" Padding="9,2" Margin="10,0,0,0" VerticalAlignment="Center"><TextBlock Name="Count" FontFamily="Segoe UI" Text="0" FontSize="13" FontWeight="SemiBold" Foreground="#6153C9"/></Border></StackPanel>
+ <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+  <Button Name="ShowLive" Content="实时字幕" Foreground="#6753DC" Visibility="Collapsed" Height="35" Padding="10,4" Margin="0,0,4,0"/>
+  <Button Name="Clear" Content="清空" Style="{StaticResource Plain}" Visibility="Collapsed" Margin="0,0,6,0"/>
+  <Button Name="AddFile" Padding="12,6" MinHeight="32" Height="35"><StackPanel Orientation="Horizontal"><Viewbox Width="13" Height="13" Margin="0,0,7,0" VerticalAlignment="Center"><Canvas Width="24" Height="24"><Path Data="M5 12h14 M12 5v14" Stroke="#656784" StrokeThickness="1.85" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/></Canvas></Viewbox><TextBlock Text="添加文件"/></StackPanel></Button>
+  <Button Name="AddFolder" Padding="12,6" MinHeight="32" Height="35" Margin="9,0,0,0"><StackPanel Orientation="Horizontal"><Viewbox Width="15" Height="15" Margin="0,0,7,0" VerticalAlignment="Center"><Canvas Width="24" Height="24"><Path Data="M2 6 Q2 4 4 4 H9 L12 7 H20 Q22 7 22 9 V18 Q22 20 20 20 H4 Q2 20 2 18 Z M3 10H21" Stroke="#656784" StrokeThickness="1.85" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/></Canvas></Viewbox><TextBlock Text="添加文件夹"/></StackPanel></Button>
+ </StackPanel>
+ <Grid Grid.Row="1" Margin="0,16,0,14">
+ <ListBox Name="Queue" BorderThickness="0" Background="Transparent" Visibility="Collapsed" HorizontalContentAlignment="Stretch" ScrollViewer.HorizontalScrollBarVisibility="Disabled" ScrollViewer.VerticalScrollBarVisibility="Auto" VirtualizingStackPanel.IsVirtualizing="True" ScrollViewer.CanContentScroll="True">
+  <ListBox.ItemContainerStyle><Style TargetType="ListBoxItem"><Setter Property="Padding" Value="0"/><Setter Property="HorizontalContentAlignment" Value="Stretch"/><Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ListBoxItem"><Border x:Name="line" Background="#FBFBFE" CornerRadius="10" Margin="0,0,0,6" Padding="11,10"><ContentPresenter/></Border><ControlTemplate.Triggers><Trigger Property="IsSelected" Value="True"><Setter TargetName="line" Property="Background" Value="#F0EEFF"/></Trigger><Trigger Property="IsMouseOver" Value="True"><Setter TargetName="line" Property="Background" Value="#F2F2FC"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter></Style></ListBox.ItemContainerStyle>
+  <ListBox.ItemTemplate><DataTemplate>
+   <Grid ToolTip="{Binding Full}"><Grid.ColumnDefinitions><ColumnDefinition Width="27"/><ColumnDefinition Width="46"/><ColumnDefinition Width="*"/><ColumnDefinition Width="82"/><ColumnDefinition Width="32"/></Grid.ColumnDefinitions>
+    <TextBlock Text="{Binding Number}" Style="{StaticResource Hint}"/><Border Grid.Column="1" Width="36" Height="36" Background="#EAE7FF" CornerRadius="10" HorizontalAlignment="Left"><Viewbox Width="17" Height="17" Margin="0" VerticalAlignment="Center"><Canvas Width="24" Height="24"><Path Data="M9 17V6L20 3V15 M9 17 A3 3 0 1 1 3 17 A3 3 0 1 1 9 17 M20 15 A3 3 0 1 1 14 15 A3 3 0 1 1 20 15" Stroke="#6953D8" StrokeThickness="1.85" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/></Canvas></Viewbox></Border>
+    <StackPanel Grid.Column="2" VerticalAlignment="Center"><TextBlock Text="{Binding Name}" TextTrimming="CharacterEllipsis" FontSize="14" FontWeight="SemiBold"/><TextBlock Text="{Binding Detail}" Style="{StaticResource ModeDetail}" TextTrimming="CharacterEllipsis"/></StackPanel>
+    <TextBlock Grid.Column="3" Text="{Binding Status}" Foreground="{Binding Ink}" FontSize="12" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+    <Button Grid.Column="4" Style="{StaticResource Plain}" ToolTip="仅从队列移除" Tag="{Binding Full}" IsEnabled="{Binding Editable}" Padding="2" MinHeight="28" Width="28" Height="28"><Viewbox Width="12" Height="12" Margin="0" VerticalAlignment="Center"><Canvas Width="24" Height="24"><Path Data="M5 5L19 19 M5 19L19 5" Stroke="#656784" StrokeThickness="1.85" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/></Canvas></Viewbox></Button>
+   </Grid>
+  </DataTemplate></ListBox.ItemTemplate>
+ </ListBox>
+ <Border x:Name="DropZone" CornerRadius="15" Cursor="Hand" ClipToBounds="True">
+ <Border.Background><LinearGradientBrush StartPoint=".1,0" EndPoint=".9,1"><GradientStop Color="#F4F2FF" Offset="0"/><GradientStop Color="#F8F8FF" Offset=".55"/><GradientStop Color="#F0F4FF" Offset="1"/></LinearGradientBrush></Border.Background>
+ <Grid>
+   <Grid Name="EventHorizon" Visibility="Collapsed" IsHitTestVisible="False">
+ <Border CornerRadius="15"><Border.Background><RadialGradientBrush Center=".49,.39" GradientOrigin=".49,.39" RadiusX=".75" RadiusY=".92"><GradientStop Offset="0" Color="#552261"/><GradientStop Offset=".42" Color="#1D1B47"/><GradientStop Offset="1" Color="#060A1B"/></RadialGradientBrush></Border.Background></Border>
+ <Grid Name="OrbitStars" Margin="6" ClipToBounds="True"/>
+ <Viewbox Margin="4" Stretch="Uniform">
+  <Canvas Width="600" Height="310" ClipToBounds="True">
+   <Canvas.Resources>
+    <LinearGradientBrush x:Key="Disk" StartPoint="0,.5" EndPoint="1,.5"><GradientStop Color="#003B61F1" Offset="0"/><GradientStop Color="#7C77FF" Offset=".19"/><GradientStop Color="#FDC3FE" Offset=".4"/><GradientStop Color="#FFF5CE" Offset=".57"/><GradientStop Color="#FF936E" Offset=".72"/><GradientStop Color="#00F44D95" Offset="1"/></LinearGradientBrush>
+    <RadialGradientBrush x:Key="Light"><GradientStop Color="#FFFFE8" Offset="0"/><GradientStop Color="#FFFFCC84" Offset=".34"/><GradientStop Color="#9AFF557F" Offset=".55"/><GradientStop Color="#417747FF" Offset=".72"/><GradientStop Color="#003C2AC4" Offset="1"/></RadialGradientBrush>
+   </Canvas.Resources>
+   <Canvas Width="600" Height="230" RenderTransformOrigin=".5,.5">
+    <Canvas.RenderTransform><RotateTransform Angle="-11"/></Canvas.RenderTransform>
+    <Ellipse Width="520" Height="128" Canvas.Left="40" Canvas.Top="51" Fill="{StaticResource Light}" Opacity=".55"/>
+    <Ellipse Width="260" Height="214" Canvas.Left="170" Canvas.Top="8" Fill="{StaticResource Light}" Opacity=".7"/>
+    <Ellipse Width="524" Height="61" Canvas.Left="38" Canvas.Top="83" Stroke="{StaticResource Disk}" StrokeThickness="1.1" Opacity=".56"/>
+    <Ellipse Width="470" Height="47" Canvas.Left="65" Canvas.Top="90" Stroke="{StaticResource Disk}" StrokeThickness="4" Opacity=".6"/>
+    <Ellipse Width="558" Height="24" Canvas.Left="21" Canvas.Top="102" Fill="{StaticResource Disk}"/>
+    <Path Stroke="{StaticResource Disk}" StrokeThickness="7" Data="M77,113 Q201,102 228,82 C252,33 339,26 370,80 Q392,105 533,112" Opacity=".65"/>
+    <Path Stroke="{StaticResource Disk}" StrokeThickness="2" Data="M45,114 Q214,105 229,74 C262,11 350,31 374,78 Q390,102 555,114"/>
+    <Ellipse Width="139" Height="139" Canvas.Left="230.5" Canvas.Top="45.5" Stroke="#B4FFD8C9" StrokeThickness="2.5"/>
+    <Ellipse Width="129" Height="129" Canvas.Left="235.5" Canvas.Top="50.5" Fill="#050617" Stroke="#FFF9D7" StrokeThickness="3.4"/>
+    <Ellipse Width="120" Height="120" Canvas.Left="240" Canvas.Top="55" Fill="#020311" Stroke="#AF6144AB" StrokeThickness="1"/>
+    <Path Data="M18,112 Q185,103 244,119 Q299,132 357,119 Q410,102 582,112 Q414,117 353,138 Q302,159 244,138 Q200,120 18,112" Fill="{StaticResource Disk}"/>
+    <Path Data="M78,112 Q206,105 244,125 Q296,143 355,125 Q420,104 530,112" Stroke="#FFFFE5" StrokeThickness="2" Opacity=".95"/>
+    <Path Data="M23,116 Q194,121 239,144 Q297,175 358,144 Q404,120 577,116" Stroke="{StaticResource Disk}" StrokeThickness="1.4" Opacity=".82"/>
+    <Canvas Width="600" Height="230" Name="OrbitDust"/>
+   </Canvas>
+   <TextBlock Canvas.Top="231" Width="600" TextAlignment="Center" Text="拖入音频、视频或文件夹" FontSize="23" FontWeight="SemiBold" Foreground="#FFFFFF"/>
+   <TextBlock Canvas.Top="272" Width="600" TextAlignment="Center" Text="或点击此处选择音轨" FontSize="14" Foreground="#D1D7FF"/>
+  </Canvas>
+ </Viewbox>
+</Grid>
+   <Grid Name="Lunar" Visibility="Collapsed" IsHitTestVisible="False">
+ <Border CornerRadius="15">
+  <Border.Background><LinearGradientBrush StartPoint="0,0" EndPoint=".25,1"><GradientStop Color="#0F193F" Offset="0"/><GradientStop Color="#343882" Offset=".52"/><GradientStop Color="#9070BE" Offset=".8"/><GradientStop Color="#F4A9AA" Offset="1"/></LinearGradientBrush></Border.Background>
+ </Border>
+ <Grid Name="HeroStars" Margin="6" ClipToBounds="True"/>
+ <Viewbox Stretch="Fill" Margin="0,0,0,9"><Canvas Width="600" Height="295" ClipToBounds="True">
+  <Path Data="M0,120 Q130,80 290,165 T600,68 L600,175 Q423,222 300,180 T0,190Z" Fill="#1351F3ED"/>
+  <Path Data="M0,146 Q120,78 302,165 T600,98" Stroke="#304BD7FF" StrokeThickness="1.2"/>
+  <Path Data="M0,241 L62,216 76,220 121,193 146,210 173,199 266,252 331,239 398,218 426,223 482,197 508,212 527,199 600,222 600,295 0,295Z" Fill="#6A5D9E"/>
+  <Path Data="M0,205 L27,219 39,216 84,243 127,235 217,266 302,270 376,266 446,247 476,248 543,214 559,214 600,187 600,295 0,295Z" Fill="#3F447F"/>
+  <Path Data="M0,236 Q132,284 250,275 T415,279 Q485,262 600,235 L600,295 0,295Z" Fill="#202B5C"/>
+  <Path Data="M0,260 Q130,297 266,288 L385,292 Q475,272 600,254 L600,295 0,295Z" Fill="#131F45"/>
+  <Path Data="M468,16 L362,72 L369,70Z" Fill="#90FBFBFF"/><Path Data="M160,27 L74,75 81,73Z" Fill="#72C6ECFF"/>
+ </Canvas></Viewbox>
+ <Border VerticalAlignment="Bottom" Height="12" Background="#131F45" CornerRadius="0,0,14,14"/>
+ <Rectangle Margin="15,17" IsHitTestVisible="False"><Rectangle.Fill><RadialGradientBrush Center=".5,.65" GradientOrigin=".5,.65" RadiusX=".43" RadiusY=".36"><GradientStop Color="#A8121742" Offset="0"/><GradientStop Color="#7F1A1847" Offset=".36"/><GradientStop Color="#001D1A40" Offset="1"/></RadialGradientBrush></Rectangle.Fill></Rectangle>
+ <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,-8,0,0">
+  <Viewbox Width="168" Height="95"><Canvas Width="168" Height="95">
+   <Ellipse Width="164" Height="135" Canvas.Top="-20"><Ellipse.Fill><RadialGradientBrush><GradientStop Color="#9DA2CAFF" Offset="0"/><GradientStop Color="#006099FC" Offset="1"/></RadialGradientBrush></Ellipse.Fill></Ellipse>
+   <Ellipse Width="84" Height="84" Canvas.Left="42" Canvas.Top="5" Stroke="#558EC9FF" StrokeDashArray="1,5"/>
+   <Path Fill="#FFF4D5" Data="M88 18 A31 31 0 1 0 114 56 A28 28 0 0 1 88 18Z"/>
+   <Path Fill="#FFF1C4" Data="M106 23 Q107 34 116 34 Q107 35 106 45 Q105 35 96 34 Q105 33 106 23Z M131 8 L133 13 138 15 133 17 131 22 129 17 124 15 129 13Z"/>
+   <Path Stroke="#96ECFC" StrokeThickness="2" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Data="M10,45 V49 M17,40 V54 M24,34 V60 M31,42 V52 M137,42 V52 M144,34 V60 M151,40 V54 M158,45 V49"/>
+  </Canvas></Viewbox>
+  <TextBlock Text="拖入音频、视频或文件夹" FontSize="21" FontWeight="SemiBold" Foreground="White" HorizontalAlignment="Center" Margin="0,4,0,8"/>
+  <TextBlock Text="或点击此处选择音轨" FontSize="13" Foreground="#F1F4FF" HorizontalAlignment="Center"/>
+ </StackPanel>
+</Grid>
+<Rectangle x:Name="Outline" RadiusX="15" RadiusY="15" Stroke="#BDB3F3" StrokeThickness="1.4" StrokeDashArray="5 4" Margin="1"/>
+   <Border Name="PicturePrompt" Visibility="Collapsed" VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="12,0,12,24" Padding="20,12" Background="#EDFFFFFF" CornerRadius="14"><StackPanel Orientation="Horizontal"><TextBlock Text="＋" Foreground="#6552D0" FontWeight="Bold" FontSize="16" Margin="0,0,7,0"/><TextBlock Text="拖入音频、视频或文件夹，或点击选择" FontSize="14" FontWeight="SemiBold" VerticalAlignment="Center"/></StackPanel></Border>
+   <Viewbox Name="DefaultArt" Margin="14,8" StretchDirection="DownOnly" Stretch="Uniform">
+    <StackPanel Width="570">
+      <Canvas Width="560" Height="168" HorizontalAlignment="Center" IsHitTestVisible="False">
+<Ellipse Canvas.Left="201" Canvas.Top="8" Width="158" Height="151" Fill="#EEE9FF"/>
+<Ellipse Canvas.Left="199" Canvas.Top="143" Width="164" Height="13" Fill="#DDDAF6"/>
+<Rectangle Canvas.Left="365" Canvas.Top="83" Width="4" Height="8" RadiusX="2" RadiusY="2" Fill="#B0A4F9" Opacity="1.00"/><Rectangle Canvas.Left="191" Canvas.Top="83" Width="4" Height="8" RadiusX="2" RadiusY="2" Fill="#B0A4F9" Opacity="1.00"/><Rectangle Canvas.Left="373" Canvas.Top="80.5" Width="4" Height="13" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.97"/><Rectangle Canvas.Left="183" Canvas.Top="80.5" Width="4" Height="13" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.97"/><Rectangle Canvas.Left="381" Canvas.Top="76" Width="4" Height="22" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.94"/><Rectangle Canvas.Left="175" Canvas.Top="76" Width="4" Height="22" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.94"/><Rectangle Canvas.Left="389" Canvas.Top="82" Width="4" Height="10" RadiusX="2" RadiusY="2" Fill="#B0A4F9" Opacity="0.91"/><Rectangle Canvas.Left="167" Canvas.Top="82" Width="4" Height="10" RadiusX="2" RadiusY="2" Fill="#B0A4F9" Opacity="0.91"/><Rectangle Canvas.Left="397" Canvas.Top="72" Width="4" Height="30" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.88"/><Rectangle Canvas.Left="159" Canvas.Top="72" Width="4" Height="30" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.88"/><Rectangle Canvas.Left="405" Canvas.Top="58.5" Width="4" Height="57" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.84"/><Rectangle Canvas.Left="151" Canvas.Top="58.5" Width="4" Height="57" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.84"/><Rectangle Canvas.Left="413" Canvas.Top="77" Width="4" Height="20" RadiusX="2" RadiusY="2" Fill="#B0A4F9" Opacity="0.81"/><Rectangle Canvas.Left="143" Canvas.Top="77" Width="4" Height="20" RadiusX="2" RadiusY="2" Fill="#B0A4F9" Opacity="0.81"/><Rectangle Canvas.Left="421" Canvas.Top="67.5" Width="4" Height="39" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.78"/><Rectangle Canvas.Left="135" Canvas.Top="67.5" Width="4" Height="39" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.78"/><Rectangle Canvas.Left="429" Canvas.Top="54" Width="4" Height="66" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.75"/><Rectangle Canvas.Left="127" Canvas.Top="54" Width="4" Height="66" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.75"/><Rectangle Canvas.Left="437" Canvas.Top="70.5" Width="4" Height="33" RadiusX="2" RadiusY="2" Fill="#B0A4F9" Opacity="0.72"/><Rectangle Canvas.Left="119" Canvas.Top="70.5" Width="4" Height="33" RadiusX="2" RadiusY="2" Fill="#B0A4F9" Opacity="0.72"/><Rectangle Canvas.Left="445" Canvas.Top="80" Width="4" Height="14" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.69"/><Rectangle Canvas.Left="111" Canvas.Top="80" Width="4" Height="14" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.69"/><Rectangle Canvas.Left="453" Canvas.Top="74.5" Width="4" Height="25" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.66"/><Rectangle Canvas.Left="103" Canvas.Top="74.5" Width="4" Height="25" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.66"/><Rectangle Canvas.Left="461" Canvas.Top="62.5" Width="4" Height="49" RadiusX="2" RadiusY="2" Fill="#B0A4F9" Opacity="0.63"/><Rectangle Canvas.Left="95" Canvas.Top="62.5" Width="4" Height="49" RadiusX="2" RadiusY="2" Fill="#B0A4F9" Opacity="0.63"/><Rectangle Canvas.Left="469" Canvas.Top="52" Width="4" Height="70" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.60"/><Rectangle Canvas.Left="87" Canvas.Top="52" Width="4" Height="70" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.60"/><Rectangle Canvas.Left="477" Canvas.Top="68.5" Width="4" Height="37" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.57"/><Rectangle Canvas.Left="79" Canvas.Top="68.5" Width="4" Height="37" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.57"/><Rectangle Canvas.Left="485" Canvas.Top="79.5" Width="4" Height="15" RadiusX="2" RadiusY="2" Fill="#B0A4F9" Opacity="0.54"/><Rectangle Canvas.Left="71" Canvas.Top="79.5" Width="4" Height="15" RadiusX="2" RadiusY="2" Fill="#B0A4F9" Opacity="0.54"/><Rectangle Canvas.Left="493" Canvas.Top="71" Width="4" Height="32" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.50"/><Rectangle Canvas.Left="63" Canvas.Top="71" Width="4" Height="32" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.50"/><Rectangle Canvas.Left="501" Canvas.Top="77" Width="4" Height="20" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.47"/><Rectangle Canvas.Left="55" Canvas.Top="77" Width="4" Height="20" RadiusX="2" RadiusY="2" Fill="#C3B7FF" Opacity="0.47"/><Rectangle Canvas.Left="509" Canvas.Top="81.5" Width="4" Height="11" RadiusX="2" RadiusY="2" Fill="#B0A4F9" Opacity="0.44"/><Rectangle Canvas.Left="47" Canvas.Top="81.5" Width="4" Height="11" RadiusX="2" RadiusY="2" Fill="#B0A4F9" Opacity="0.44"/>
+<Path Fill="#8B76EC" Data="M165,39 L165,21 182,18 182,38 C179,46 169,44 173,38 Q175,35 179,36 L179,25 168,27 168,41 C166,48 154,48 158,41 Q160,38 165,39Z"/>
+<Path Fill="#EBA438" Data="M387,28 Q386,39 377,39 Q386,40 387,50 Q388,40 398,39 Q388,38 387,28Z M193,113 Q192,122 184,123 Q192,124 193,133 Q194,124 203,123 Q194,122 193,113Z"/>
+<Path Fill="#9F88F6" Data="M369,124 Q368,131 360,132 Q368,133 369,141 Q370,133 378,132 Q370,131 369,124Z"/>
+<Ellipse Width="6" Height="6" Canvas.Left="207" Canvas.Top="46" Fill="#B6ABFF"/><Ellipse Width="7" Height="7" Canvas.Left="418" Canvas.Top="113" Fill="#FFBC65"/>
+<Path Fill="#FFA144" Stroke="#8F5437" StrokeThickness="2.5" Data="M234,144 C230,136 248,134 262,140 Q272,150 255,151 Q237,152 234,144Z M298,143 C307,134 326,134 326,145 C323,152 298,155 298,143Z"/>
+<Path Stroke="#41396D" StrokeThickness="14" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Data="M219,91 C210,-11 350,-11 341,91"/>
+<Path Stroke="#907BFE" StrokeThickness="7" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Data="M219,85 C211,-9 349,-9 341,85"/>
+<Path Stroke="#754A38" StrokeThickness="2.6" StrokeLineJoin="Round" Data="M267,35 C247,14 273,12 278,30 C285,8 305,19 290,35 C322,39 338,65 336,94 C349,114 332,146 287,146 L272,146 C226,146 211,116 224,94 C221,63 242,41 267,35Z">
+<Path.Fill><LinearGradientBrush StartPoint=".45,0" EndPoint=".55,1"><GradientStop Color="#FFF5A0" Offset="0"/><GradientStop Color="#FFD351" Offset=".7"/><GradientStop Color="#FFBC38" Offset="1"/></LinearGradientBrush></Path.Fill></Path>
+<Path Fill="#FFF3B5" Data="M244,134 C244,97 316,97 316,134 C298,148 260,148 244,134"/>
+<Path Fill="#FFC23F" Stroke="#88543A" StrokeThickness="2.5" Data="M232,109 C207,115 228,140 244,127 Q249,121 241,115 M328,109 C353,115 332,140 316,127 Q311,121 319,115"/>
+<Ellipse Fill="#FFAA72" Canvas.Left="237" Canvas.Top="87" Width="18" Height="10"/><Ellipse Fill="#FFAA72" Canvas.Left="305" Canvas.Top="87" Width="18" Height="10"/>
+<Path Data="M247,78 Q255,88 263,78 M297,78 Q305,88 313,78" StrokeThickness="4" Stroke="#523646" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+<Path Fill="#FF943E" Stroke="#804536" StrokeThickness="2.2" Data="M270,91 Q280,81 290,91 Q281,104 270,91Z"/>
+<Path Fill="#5F51C6" Stroke="#41396D" StrokeThickness="3" Data="M214,69 Q203,71 205,90 L207,101 Q209,112 223,111 L233,109 Q238,105 234,88 L231,73 Q229,66 222,67Z M346,69 Q357,71 355,90 L353,101 Q351,112 337,111 L327,109 Q322,105 326,88 L329,73 Q331,66 338,67Z"/>
+<Path Stroke="#BDB1FF" StrokeThickness="6.5" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Data="M221,74 L226,103 M339,74 L334,103"/>
+<Path Stroke="#FFF8D1" StrokeThickness="5" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Data="M241,63 Q246,54 257,50"/>
+</Canvas>
+      <TextBlock Text="拖入音频、视频或文件夹" HorizontalAlignment="Center" FontSize="21" FontWeight="SemiBold" Margin="0,8,0,0"/>
+      <TextBlock HorizontalAlignment="Center" Margin="0,10,0,0" Foreground="#747995" FontSize="14"><Run Text="也可以"/><Run Text=" 点击选择文件 " Foreground="#6750DE" FontWeight="SemiBold"/><Run Text="，支持多选"/></TextBlock>
+      <TextBlock Text="音频 → LRC     ·     视频 → 外挂 SRT" Foreground="#8587A6" FontSize="12.5" FontFamily="Segoe UI" HorizontalAlignment="Center" Margin="0,22,0,16"/>
+    </StackPanel>
+   </Viewbox>
+ </Grid></Border>
+ <Border x:Name="DragCover" Visibility="Collapsed" Background="#F2EFEFFF" BorderBrush="#7866E4" BorderThickness="2" CornerRadius="14" IsHitTestVisible="False"><TextBlock Text="松开鼠标，添加音轨" Foreground="#624BD1" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center"/></Border>
+ </Grid>
+ <StackPanel Grid.Row="2" Orientation="Horizontal"><Viewbox Width="13" Height="13" Margin="0,0,7,0" VerticalAlignment="Center"><Canvas Width="24" Height="24"><Path Data="M22 12 A10 10 0 1 1 2 12 A10 10 0 1 1 22 12 M12 11 L12 17 M12 7 V7.4" Stroke="#8F92AD" StrokeThickness="1.85" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/></Canvas></Viewbox><TextBlock Style="{StaticResource Hint}" Text="同一批音轨共用姓名表，请按作品分别添加。"/></StackPanel>
+ <TextBlock Grid.Row="2" Name="Size" HorizontalAlignment="Right" Style="{StaticResource Hint}" Text="音频 LRC · 视频 SRT"/>
+ </Grid></Border>
+<Border Name="LiveCard" Style="{StaticResource Card}" Visibility="Collapsed">
+<Grid><Grid.RowDefinitions><RowDefinition Height="40"/><RowDefinition Height="76"/><RowDefinition Height="*"/><RowDefinition Height="34"/></Grid.RowDefinitions>
+ <StackPanel Orientation="Horizontal"><TextBlock Style="{StaticResource Title}" Text="实时字幕"/><Border Background="#EEEBFF" CornerRadius="8" Padding="10,4" Margin="12,0" VerticalAlignment="Center"><TextBlock Name="CaptionBadge" FontSize="12" Foreground="#6551CC" FontWeight="SemiBold"/></Border></StackPanel>
+ <Button Name="ToQueue" Content="音轨队列  ›" HorizontalAlignment="Right" Height="34" Padding="14,5"/>
+ <Grid Grid.Row="1" Margin="1,12,1,8"><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+ <TextBlock Name="LiveName" FontSize="15" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" Margin="0,0,15,0"/>
+ <TextBlock Name="LiveTime" Grid.Column="1" Foreground="#272045" FontFamily="Consolas" FontSize="14" Margin="0,4,0,0"/>
+ <TextBlock Grid.ColumnSpan="2" Name="LiveStage" Foreground="#23213A" FontSize="13" Margin="0,27,0,0"/></Grid>
+ <Grid Grid.Row="2"><TextBlock Name="LiveEmpty" Foreground="#8F93AE" FontSize="14" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+ <ListBox Name="Lines" BorderThickness="0" Background="Transparent" ScrollViewer.HorizontalScrollBarVisibility="Disabled" ScrollViewer.VerticalScrollBarVisibility="Auto" VirtualizingStackPanel.VirtualizationMode="Recycling">
+ <ListBox.ItemContainerStyle><Style TargetType="ListBoxItem"><Setter Property="HorizontalContentAlignment" Value="Stretch"/><Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ListBoxItem"><Border Name="CueBg" CornerRadius="11" Padding="14,10" Margin="0,2,5,3" Background="#F8F9FD"><ContentPresenter/></Border><ControlTemplate.Triggers><Trigger Property="IsSelected" Value="True"><Setter TargetName="CueBg" Property="Background" Value="#F0EDFF"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter></Style></ListBox.ItemContainerStyle>
+ <ListBox.ItemTemplate><DataTemplate><StackPanel><DockPanel><TextBlock DockPanel.Dock="Right" Text="{Binding Index}" FontFamily="Consolas" FontSize="12" Foreground="#5A5F7A"/><TextBlock Text="{Binding Timing}" FontFamily="Consolas" FontSize="13" Foreground="#5946B2" FontWeight="Bold"/></DockPanel><TextBlock Text="{Binding Caption}" TextWrapping="Wrap" FontSize="16" LineHeight="24" Foreground="#29264B" Margin="0,3,0,0"/></StackPanel></DataTemplate></ListBox.ItemTemplate>
+ </ListBox></Grid>
+ <Grid Grid.Row="3" Margin="0,2,0,0"><StackPanel Orientation="Horizontal"><Button Name="LivePrev" Content="‹  上一轨" Style="{StaticResource Plain}" Padding="4,3" MinHeight="28"/><Button Name="LiveNext" Content="下一轨  ›" Style="{StaticResource Plain}" Padding="8,3" MinHeight="28" Margin="8,0,0,0"/></StackPanel>
+ <CheckBox Name="Follow" Content="跟随最新" HorizontalAlignment="Right" VerticalAlignment="Center" IsChecked="True" ToolTip="取消后可向上翻阅，不再自动滚动或切轨"/></Grid>
+</Grid></Border>
+ <Border Name="OptionsCard" Grid.Column="2" Style="{StaticResource Card}">
+ <Grid><Grid.RowDefinitions><RowDefinition Height="36"/><RowDefinition Height="17"/><RowDefinition Height="67*"/><RowDefinition Height="10"/><RowDefinition Height="72*"/><RowDefinition Height="10"/><RowDefinition Height="72*"/><RowDefinition Height="48"/><RowDefinition Height="43"/><RowDefinition Height="34"/><RowDefinition Height="34"/></Grid.RowDefinitions>
+ <TextBlock Style="{StaticResource Title}" Text="运行模式"/>
+ <TextBlock Name="ModeBadge" HorizontalAlignment="Right" Style="{StaticResource Hint}" Text="日语  →  中文"/>
+ <Grid Name="ModePanel" Grid.Row="2" Grid.RowSpan="5">
+ <Grid.RowDefinitions><RowDefinition Height="67*"/><RowDefinition Height="10"/><RowDefinition Height="72*"/><RowDefinition Height="10"/><RowDefinition Height="72*"/></Grid.RowDefinitions>
+ <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="10"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+ <RadioButton x:Name="Auto" IsChecked="True" Grid.ColumnSpan="3" GroupName="Device" Tag="auto">
+ <StackPanel Orientation="Horizontal"><Border Background="#E6DFFF" CornerRadius="10" Height="38" Width="38" VerticalAlignment="Center"><Path Stretch="Uniform" Height="21" Fill="#7357E5" Data="M11 1 Q11 10 21 11 Q11 12 11 22 Q10 12 1 11 Q10 10 11 1 M20 0 Q20 4 24 4 Q20 4 20 8 Q20 4 16 4 Q20 4 20 0"/></Border>
+ <StackPanel Margin="10,0,0,0" VerticalAlignment="Center"><StackPanel Orientation="Horizontal"><TextBlock Text="自动选择" FontWeight="SemiBold"/><TextBlock Margin="8,1,0,0" FontSize="11" VerticalAlignment="Center" Text="推荐" Foreground="#765DE4"/></StackPanel>
+ <TextBlock Style="{StaticResource ModeDetail}" Text="根据空闲显存和音轨数量选择"/></StackPanel></StackPanel></RadioButton>
+ <RadioButton Name="High" GroupName="Device" Tag="high" Grid.Row="2" Grid.Column="0"><StackPanel><TextBlock FontWeight="SemiBold" Text="GPU 高显存"/><TextBlock Style="{StaticResource ModeDetail}" Text="单轨并行预载"/></StackPanel></RadioButton>
+<RadioButton Name="Low" GroupName="Device" Tag="low" Grid.Row="2" Grid.Column="2"><StackPanel><TextBlock FontWeight="SemiBold" Text="GPU 低显存"/><TextBlock Style="{StaticResource ModeDetail}" Text="多轨串行"/></StackPanel></RadioButton>
+<RadioButton Name="Cpu" GroupName="Device" Tag="cpu" Grid.Row="4" Grid.Column="0"><StackPanel><TextBlock FontWeight="SemiBold" Text="CPU 标准"/><TextBlock Style="{StaticResource ModeDetail}" Text="FP32 · 优先质量"/></StackPanel></RadioButton>
+<RadioButton Name="Int8" GroupName="Device" Tag="cpu-int8" Grid.Row="4" Grid.Column="2"><StackPanel><TextBlock FontWeight="SemiBold" Text="CPU 快速"/><TextBlock Style="{StaticResource ModeDetail}" Text="INT8 · 优先速度"/></StackPanel></RadioButton>
+ </Grid>
+ <TextBlock Grid.Row="7" x:Name="ModeHint" Text="优先使用 GPU，不可用时切换至 CPU 标准。" TextWrapping="Wrap" Style="{StaticResource Hint}"/>
+ <Border Grid.Row="8" BorderThickness="0,1,0,0" BorderBrush="#ECECF4"><Grid><TextBlock Text="CPU 主译线程" VerticalAlignment="Center" Foreground="#535671" FontSize="13"/>
+ <Grid HorizontalAlignment="Right" Width="140"><Grid.ColumnDefinitions><ColumnDefinition Width="30"/><ColumnDefinition Width="80"/><ColumnDefinition Width="30"/></Grid.ColumnDefinitions>
+ <Button x:Name="Minus" MinHeight="27" Height="28" Padding="0" Content="−" FontSize="16"/><TextBlock Grid.Column="1" x:Name="Threads" Text="自动 ≤ 8" TextAlignment="Center" FontSize="13" VerticalAlignment="Center"/><Button Grid.Column="2" x:Name="Plus" MinHeight="27" Height="28" Padding="0" Content="+" FontSize="16"/></Grid></Grid></Border>
+ <Grid Grid.Row="9">
+ <Button Name="ImportPrimary" Style="{StaticResource Plain}" Content="导入 P75" FontSize="13" HorizontalAlignment="Left" Padding="1,1" MinHeight="27" ToolTip="选择 P75 合并后的 CT2 model.bin，仅本地读取并核验"/>
+ <CheckBox Name="Names" Content="姓名识别" HorizontalAlignment="Right" VerticalAlignment="Center" ToolTip="可选组件。缺少时取消勾选即可按原文直译。"/>
+ </Grid>
+ <Grid Grid.Row="10"><CheckBox Name="Offline" Content="仅离线运行" VerticalAlignment="Center" ToolTip="不联网补齐模型文件，缺件时会提示"/><CheckBox Name="Force" Content="强制重新翻译" ToolTip="忽略历史结果，另存新批次，不覆盖原字幕" HorizontalAlignment="Right" VerticalAlignment="Center"/></Grid>
+ </Grid>
+ </Border>
+</Grid>
+<Border Name="FooterCard" Grid.Row="2" Style="{StaticResource Card}" Margin="28,16,28,24" Padding="23,15">
+ <DockPanel LastChildFill="True">
+ <Border DockPanel.Dock="Top" BorderThickness="0,0,0,1" BorderBrush="#EBEAF4" Margin="0,0,0,10" Padding="0,0,0,10">
+ <Grid Height="34"><StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+ <TextBlock Name="FormatLabel" Text="输出格式" FontWeight="SemiBold" FontSize="15" VerticalAlignment="Center"/>
+ <Border CornerRadius="6" Background="#F1F0FC" Margin="9,0,23,0" Padding="7,3"><TextBlock Text="可多选" Foreground="#6754D0" FontSize="11"/></Border>
+ <StackPanel Name="Formats" Orientation="Horizontal" VerticalAlignment="Center">
+ <CheckBox Name="FmtLRC" Content="LRC" Margin="0,0,25,0" FontSize="14" FontWeight="SemiBold" IsChecked="True" ToolTip="按行显示，适合音频播放器"/>
+ <CheckBox Name="FmtSRT" Content="SRT" Margin="0,0,25,0" FontSize="14" FontWeight="SemiBold" IsChecked="False" ToolTip="带起止时间，适合视频播放器"/>
+ <CheckBox Name="FmtVTT" Content="VTT" Margin="0,0,25,0" FontSize="14" FontWeight="SemiBold" IsChecked="False" ToolTip="WebVTT，适合网页播放器"/>
+ <CheckBox Name="FmtASS" Content="ASS" Margin="0,0,25,0" FontSize="14" FontWeight="SemiBold" IsChecked="False" ToolTip="带默认样式的字幕，适合后期制作"/>
+ <CheckBox Name="FmtTXT" Content="TXT" Margin="0,0,25,0" FontSize="14" FontWeight="SemiBold" IsChecked="False" ToolTip="纯中文译文，每句一行，不带时间戳"/>
+ </StackPanel></StackPanel>
+ <StackPanel Orientation="Horizontal" HorizontalAlignment="Right"><TextBlock Name="FmtHint" Style="{StaticResource Hint}" Margin="0,0,13,0"/><Button Name="Export" Padding="12,5" Height="33" MinHeight="32" Foreground="#6450D5" Content="重新导出" ToolTip="按所选格式导出已完成的整批字幕，无需重新翻译"/></StackPanel>
+ </Grid></Border>
+ <Grid><Grid.RowDefinitions><RowDefinition Height="32"/><RowDefinition Height="22"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+ <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+ <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+ <Border CornerRadius="7" Background="#F0EDFF" Padding="10,4" VerticalAlignment="Center" Margin="0,0,12,0"><TextBlock Name="Phase" Text="待开始" Foreground="#6652D5" FontSize="13" FontWeight="SemiBold"/></Border>
+ <TextBlock Name="Status" Text="添加音轨后即可开始翻译" Foreground="#38354E" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" FontSize="13" Grid.Column="1"/>
+ </Grid>
+ <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center"><TextBlock x:Name="Done" Text="0 / 0 轨" Foreground="#38354E" VerticalAlignment="Center" Margin="14,0"/><Viewbox Width="14" Height="14" Margin="0,0,7,0" VerticalAlignment="Center"><Canvas Width="24" Height="24"><Path Data="M22 12 A10 10 0 1 1 2 12 A10 10 0 1 1 22 12 M12 6 V12 L16 14" Stroke="#898CA7" StrokeThickness="1.85" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/></Canvas></Viewbox><TextBlock Style="{StaticResource Hint}" Text="预计剩余"/><TextBlock x:Name="ETA" Text="--:--:--" FontFamily="Consolas" FontSize="15" Margin="7,2,22,0" VerticalAlignment="Center"/><TextBlock Name="Percent" Text="0%" FontFamily="Segoe UI" FontWeight="SemiBold" Foreground="#402D88" VerticalAlignment="Center" FontSize="21" MinWidth="55" TextAlignment="Right"/></StackPanel>
+ <Border Grid.Row="1" Grid.ColumnSpan="2" Height="8" Background="#EFEEF7" CornerRadius="4">
+  <Border Name="Bar" HorizontalAlignment="Left" Width="0" CornerRadius="4"><Border.Background><LinearGradientBrush StartPoint="0,0" EndPoint="1,0"><GradientStop Offset="0" Color="#7662E9"/><GradientStop Offset="1" Color="#9B80FB"/></LinearGradientBrush></Border.Background></Border>
+ </Border>
+ <StackPanel Orientation="Horizontal" Grid.Row="2" VerticalAlignment="Bottom">
+ <Button Name="Output" Height="39" Style="{StaticResource Plain}"><StackPanel Orientation="Horizontal"><Viewbox Width="15" Height="15" Margin="0,0,7,0" VerticalAlignment="Center"><Canvas Width="24" Height="24"><Path Data="M2 6 Q2 4 4 4 H9 L12 7 H20 Q22 7 22 9 V18 Q22 20 20 20 H4 Q2 20 2 18 Z M3 10H21" Stroke="#656784" StrokeThickness="1.85" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/></Canvas></Viewbox><TextBlock Text="打开输出目录"/></StackPanel></Button>
+ <Button Name="Log" Style="{StaticResource Plain}" Margin="13,0,0,0" Height="39"><StackPanel Orientation="Horizontal"><Viewbox Width="15" Height="15" Margin="0,0,7,0" VerticalAlignment="Center"><Canvas Width="24" Height="24"><Path Data="M5 3 H15 L20 8 V21 H5 Z M15 3V8H20 M9 12H16 M9 16H15" Stroke="#656784" StrokeThickness="1.85" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/></Canvas></Viewbox><TextBlock Text="运行日志"/></StackPanel></Button>
+ <Button Name="Speed" Content="网络测速" Style="{StaticResource Plain}" Margin="12,0,0,0" Height="39" ToolTip="比较官方与镜像源，结果显示在运行日志中"/>
+ </StackPanel>
+ <StackPanel Grid.Row="2" Grid.ColumnSpan="2" HorizontalAlignment="Right" Orientation="Horizontal" VerticalAlignment="Bottom">
+  <Button Name="Pause" Height="43" MinWidth="100" IsEnabled="False"><StackPanel Orientation="Horizontal"><Viewbox Width="15" Height="15" Margin="0,0,7,0" VerticalAlignment="Center"><Canvas Width="24" Height="24"><Path Data="M8 5V19 M16 5V19" Stroke="#656784" StrokeThickness="3" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/></Canvas></Viewbox><TextBlock Text="暂停" Name="PauseLabel"/></StackPanel></Button>
+  <Button Name="Resume" Height="43" Margin="10,0" MinWidth="126" IsEnabled="False" ToolTip="复用上次的音轨和运行设置"><StackPanel Orientation="Horizontal"><Viewbox Width="15" Height="15" Margin="0,0,7,0" VerticalAlignment="Center"><Canvas Width="24" Height="24"><Path Data="M3 9 A9.5 9.5 0 1 1 4.5 18 M3 3 V9 H9 M12 7V12L15 14" Stroke="#656784" StrokeThickness="1.85" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/></Canvas></Viewbox><TextBlock Text="继续上次"/></StackPanel></Button>
+  <Button Name="Start" Style="{StaticResource Primary}" Width="162" Height="43"><StackPanel Orientation="Horizontal"><Viewbox Width="14" Height="14" Margin="0,0,7,0" VerticalAlignment="Center"><Canvas Width="24" Height="24"><Path Data="M6 3L20 12 6 21Z" Stroke="White" StrokeThickness="1.85" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/></Canvas></Viewbox><TextBlock Name="GoLabel" Text="开始翻译"/></StackPanel></Button>
+ </StackPanel>
+ </Grid>
+</DockPanel></Border>
+<Border Grid.RowSpan="3" Name="BgPane" Visibility="Collapsed" Background="#330E1030">
+ <Border Background="#FCFCFF" CornerRadius="18" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,75,28,0" Width="392" Padding="21,17" BorderBrush="#DCDCEC" BorderThickness="1">
+ <Border.Effect><DropShadowEffect BlurRadius="26" ShadowDepth="5" Opacity=".14" Color="#221F49"/></Border.Effect>
+ <StackPanel>
+ <Grid><TextBlock Text="自定义背景" Style="{StaticResource Title}"/><Button Name="BgCancel" HorizontalAlignment="Right" Content="取消" Style="{StaticResource Plain}"/></Grid>
+ <TextBlock Margin="0,3,0,12" Style="{StaticResource Hint}" Text="背景仅在本机显示，不会随字幕导出。"/>
+ <StackPanel Orientation="Horizontal" Margin="0,1,0,13">
+  <Button Name="SkyHole" Content="星空 Ⅱ · 黑洞" Padding="8,5" Margin="0,0,5,0"/>
+  <Button Name="SkyOn" Content="月夜" Padding="12,5" Margin="0,0,7,0"/>
+  <Button Name="SkyStill" Content="静态" Padding="8,5" Margin="0,0,7,0"/>
+  <Button Name="SkyOff" Content="素色" Padding="12,5"/>
+ </StackPanel>
+ <Grid Height="48"><Border CornerRadius="9" BorderThickness="1" BorderBrush="#DFDFED" Background="#F4F3FC"/><TextBlock Name="BgFile" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Margin="12,0,110,0" FontSize="13"/><Button Name="BgPick" Content="选择图片" Height="32" Margin="0,0,7,0" MinHeight="32" HorizontalAlignment="Right" Padding="12,5"/></Grid>
+ <TextBlock Name="BgMessage" TextWrapping="Wrap" FontSize="12" Foreground="#747895" Margin="0,7,0,0"/>
+ <Grid Margin="0,16,0,7"><TextBlock Text="图片模式 · 面板透明度" FontSize="14" FontWeight="SemiBold"/><TextBlock Name="BgValue" HorizontalAlignment="Right" Foreground="#6552D0"/></Grid>
+ <Slider Name="BgAlpha" Minimum="5" Maximum="65" Value="45" TickFrequency="1" IsSnapToTickEnabled="True" IsMoveToPointEnabled="True" Margin="0,2"/>
+ <TextBlock Text="字幕和操作区保留底色，确保文字清楚。" Style="{StaticResource Hint}" Margin="0,5,0,16"/>
+ <TextBlock Text="插画署名（可选）" FontWeight="SemiBold" FontSize="14"/>
+ <Border Background="White" BorderBrush="#DADAE9" BorderThickness="1" CornerRadius="8" Margin="0,8,0,4" Padding="10,8"><TextBox Name="BgArtist" MaxLength="60" Background="Transparent" BorderThickness="0" ToolTip="填写画师名，在顶部显示"/></Border>
+ <Grid Margin="0,15,0,1"><Button Name="BgReset" Content="恢复默认" HorizontalAlignment="Left" Style="{StaticResource Plain}"/><Button Name="BgApply" Content="保存背景" HorizontalAlignment="Right" Style="{StaticResource Primary}" Padding="21,8"/></Grid>
+ </StackPanel></Border>
+</Border>
+<Border Grid.RowSpan="3" Name="Shade" Visibility="Collapsed" Background="#650E0C25">
+  <Border Background="White" Width="755" Height="490" HorizontalAlignment="Center" VerticalAlignment="Center" Padding="24" CornerRadius="20">
+  <Grid><Grid.RowDefinitions><RowDefinition Height="45"/><RowDefinition Height="*"/><RowDefinition Height="52"/></Grid.RowDefinitions>
+  <TextBlock Text="运行日志" Style="{StaticResource Title}"/>
+  <Button Name="CloseLog" Content="关闭" Style="{StaticResource Plain}" HorizontalAlignment="Right"/>
+  <TextBox Name="LogBox" Grid.Row="1" TextWrapping="Wrap" FontSize="13" FontFamily="Microsoft YaHei UI" Foreground="#DEDFEF" Background="#20213A" Padding="14" IsReadOnly="True" VerticalScrollBarVisibility="Auto" BorderThickness="0"/>
+  <TextBlock Grid.Row="2" Style="{StaticResource Hint}" Text="仅显示本次窗口的记录，含本机路径，请勿公开。"/>
+  <Button Name="Copy" Grid.Row="2" HorizontalAlignment="Right" VerticalAlignment="Bottom" Content="复制日志"/>
+  </Grid></Border>
+</Border>
+</Grid></Viewbox></Window>

@@ -1,0 +1,138 @@
+{
+  "engine/models/whisper-base/config.json": {
+    "bytes": 1983,
+    "sha256": "a153c53883a6799b6f056b4a8d1a515c9926d03994682ba88a7616618d7da0c1",
+    "repo": "openai/whisper-base",
+    "revision": "e37978b90ca9030d5170a5c07aadb050351a65bb",
+    "filename": "config.json",
+    "license": "apache-2.0"
+  },
+  "engine/models/whisper-base/preprocessor_config.json": {
+    "bytes": 184990,
+    "sha256": "9b5cd03a36fbb8a627c64d98a5b5b126ead95a77720723944487311f0110b666",
+    "repo": "openai/whisper-base",
+    "revision": "e37978b90ca9030d5170a5c07aadb050351a65bb",
+    "filename": "preprocessor_config.json",
+    "license": "apache-2.0"
+  },
+  "engine/models/whisper-base/tokenizer.json": {
+    "bytes": 2480466,
+    "sha256": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566",
+    "repo": "openai/whisper-base",
+    "revision": "e37978b90ca9030d5170a5c07aadb050351a65bb",
+    "filename": "tokenizer.json",
+    "license": "apache-2.0"
+  },
+  "engine/models/whisper-base/vocab.json": {
+    "bytes": 835550,
+    "sha256": "8f680bba319e01a653d2e8a5dbc17a9157179e0576e6ce74ce0c06356c6e24f9",
+    "repo": "openai/whisper-base",
+    "revision": "e37978b90ca9030d5170a5c07aadb050351a65bb",
+    "filename": "vocab.json",
+    "license": "apache-2.0"
+  },
+  "engine/models/whisper_vad.onnx": {
+    "bytes": 119137398,
+    "sha256": "cd47513515766d57f740e3094440dbbca9ab87e026b9cf21540d7ad588c0e047",
+    "repo": "TransWithAI/Whisper-Vad-EncDec-ASMR-onnx",
+    "revision": "6ac29e2cbf2f4f8e9b639861766a8639dd666e9c",
+    "filename": "model.onnx",
+    "license": "mit"
+  },
+  "engine/models/whisper_vad_metadata.json": {
+    "bytes": 370,
+    "sha256": "aeb23b4d032b38e8fe36d6eb350c91f1ae751e0ce11813633ab9533ada4c55b3",
+    "repo": "TransWithAI/Whisper-Vad-EncDec-ASMR-onnx",
+    "revision": "6ac29e2cbf2f4f8e9b639861766a8639dd666e9c",
+    "filename": "model_metadata.json",
+    "license": "mit"
+  },
+  "models/direct/config.json": {
+    "bytes": 2796,
+    "sha256": "d86b7a7664a12559d644aa210a32ce9a7e03913e794b7ea4fb7182de69e273a7",
+    "repo": "chickenrice0721/whisper-large-v2-translate-zh-v0.2-st-ct2",
+    "revision": "2a896581429aa8100eaa5586bc36a5b3011871bc",
+    "filename": "config.json",
+    "license": "apache-2.0"
+  },
+  "models/direct/model.bin": {
+    "bytes": 3086913037,
+    "sha256": "5eaa41da29354a746a812228c2420cc9c4a183a60bb075bc654ec212b7bf8f3e"
+  },
+  "models/direct/preprocessor_config.json": {
+    "bytes": 356,
+    "sha256": "994838f1fa6462c8b9b3c90edada831f11f3dd8b4664634e18f4694d005c9dbf",
+    "repo": "chickenrice0721/whisper-large-v2-translate-zh-v0.2-st-ct2",
+    "revision": "2a896581429aa8100eaa5586bc36a5b3011871bc",
+    "filename": "preprocessor_config.json",
+    "license": "apache-2.0"
+  },
+  "models/direct/tokenizer.json": {
+    "bytes": 2480466,
+    "sha256": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566",
+    "repo": "chickenrice0721/whisper-large-v2-translate-zh-v0.2-st-ct2",
+    "revision": "2a896581429aa8100eaa5586bc36a5b3011871bc",
+    "filename": "tokenizer.json",
+    "license": "apache-2.0"
+  },
+  "models/direct/vocabulary.json": {
+    "bytes": 1068103,
+    "sha256": "5ad28279db5e546349708b9a74736e2c018737ac5a600f1048f1f26c99b85b47",
+    "repo": "chickenrice0721/whisper-large-v2-translate-zh-v0.2-st-ct2",
+    "revision": "2a896581429aa8100eaa5586bc36a5b3011871bc",
+    "filename": "vocabulary.json",
+    "license": "apache-2.0"
+  },
+  "models/ja/config.json": {
+    "bytes": 2700,
+    "sha256": "881b572085f850b76b1d2ff6d405bd4b232af72d3d899a07b549056e399f09fc"
+  },
+  "models/ja/model.bin": {
+    "bytes": 3087284237,
+    "sha256": "01041dbc312122f6f0f5ef6dd89f2ad7dc0bba7b746e8e1bc3c4f04f0af0befd"
+  },
+  "models/ja/preprocessor_config.json": {
+    "bytes": 340,
+    "sha256": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711"
+  },
+  "models/ja/tokenizer.json": {
+    "bytes": 2480617,
+    "sha256": "6d8cbd7cd0d8d5815e478dac67b85a26bbe77c1f5e0c6d76d1ce2abc0e5f21ca"
+  },
+  "models/ja/vocabulary.json": {
+    "bytes": 1068114,
+    "sha256": "c69260f2ab26d659b7c398f9a2b2b48ed0df16c3b47d7326782fd9cba71690c1"
+  },
+  "models/uie/config.json": {
+    "bytes": 550,
+    "sha256": "816279e5c9af3dddf34f30d1308e1fc2d48fa80d9406ce9a4698084f50d0cb99",
+    "repo": "Casually/uie-nano",
+    "revision": "ac5edf22b990f836082fbbad00182c6a934d3527",
+    "filename": "config.json",
+    "license": "apache-2.0"
+  },
+  "models/uie/model.safetensors": {
+    "bytes": 71660240,
+    "sha256": "eccb0b51ab4ab2f434653e1a77313517ea802a25df5dd6215f40ddaa4684d6b0",
+    "repo": "Casually/uie-nano",
+    "revision": "ac5edf22b990f836082fbbad00182c6a934d3527",
+    "filename": "model.safetensors",
+    "license": "apache-2.0"
+  },
+  "models/uie/tokenizer_config.json": {
+    "bytes": 171,
+    "sha256": "ee92ce2b2c8bedc34c2e60d8cc774c95d5b2a4ab91903921b992ada4735beaf7",
+    "repo": "Casually/uie-nano",
+    "revision": "ac5edf22b990f836082fbbad00182c6a934d3527",
+    "filename": "tokenizer_config.json",
+    "license": "apache-2.0"
+  },
+  "models/uie/vocab.txt": {
+    "bytes": 186807,
+    "sha256": "8b99e7ded859fe015d33329c4a6d75cfba7784cfe8d82db7551fbf481f262fbb",
+    "repo": "Casually/uie-nano",
+    "revision": "ac5edf22b990f836082fbbad00182c6a934d3527",
+    "filename": "vocab.txt",
+    "license": "apache-2.0"
+  }
+}

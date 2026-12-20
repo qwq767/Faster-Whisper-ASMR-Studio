@@ -1,0 +1,887 @@
+[
+  {
+    "name": "annotated-doc",
+    "version": "0.0.4",
+    "file": "annotated_doc-0.0.4-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/1e/d3/26bf1008eb3d2daa8ef4cacc7f3bfdc11818d111f7e2d0201bc6e3b49d45/annotated_doc-0.0.4-py3-none-any.whl",
+    "bytes": 5303,
+    "sha256": "571ac1dc6991c450b25a9c2d84a3705e2ae7a53467b5d111c24fa8baabbed320",
+    "license": "MIT",
+    "homepage": "https://pypi.org/project/annotated-doc/0.0.4/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/annotated-doc-0.0.4-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "anyio",
+    "version": "4.13.0",
+    "file": "anyio-4.13.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/da/42/e921fccf5015463e32a3cf6ee7f980a6ed0f395ceeaa45060b61d86486c2/anyio-4.13.0-py3-none-any.whl",
+    "bytes": 114353,
+    "sha256": "08b310f9e24a9594186fd75b4f73f4a4152069e3853f1ed8bfbf58369f4ad708",
+    "license": "MIT",
+    "homepage": "https://pypi.org/project/anyio/4.13.0/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/anyio-4.13.0-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "av",
+    "version": "17.1.0",
+    "file": "av-17.1.0-cp311-abi3-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/6b/f2/53a7cd34adb6a971d7e6d99663e74db286966c9db8afdca17472fdf0f98e/av-17.1.0-cp311-abi3-win_amd64.whl",
+    "bytes": 28036393,
+    "sha256": "5df5c1172ef1cf65a1529d612f7da7798ce2cf82c1ff7212466b538a6cc7214c",
+    "license": "BSD-3-Clause",
+    "homepage": "https://pypi.org/project/av/17.1.0/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/av-17.1.0-1.txt"
+    ],
+    "dlls": [
+      "avcodec-62-0f4d449c1bbaaa5eeb9f8a10b4cc7e85.dll",
+      "avdevice-62-e71ffbe296e3d34589fb064328316bfc.dll",
+      "avfilter-11-780a5681e7b21881ef585cd5ce000321.dll",
+      "avformat-62-9c2d3ee2527a13ca0fdcb82b33ed040a.dll",
+      "avutil-60-21bd72d722406bd9f4b24262cf4b35f3.dll",
+      "libdav1d-d92ea30c3d9c9934f860c34d1ba70766.dll",
+      "libgcc_s_seh-1-eb70c1c038eb1106448e1bc7e15ae24a.dll",
+      "libiconv-2-52797ea4538a440d60943a017fb87a4f.dll",
+      "libmp3lame-0-7a64829d195e8823e9b581d29ebd8775.dll",
+      "libopencore-amrnb-0-39f66c13099c652115aad3e3dbebfd3a.dll",
+      "libopencore-amrwb-0-715bb0ad19b03fa41dd3753676655d28.dll",
+      "libopus-0-b7c59d64d75a04d4907fe3036e46c927.dll",
+      "libsharpyuv-25eb0c4836aeeccd9b98aeb9ee77a148.dll",
+      "libstdc++-6-6cc2d0c6172bc373353f289ef20782fe.dll",
+      "libSvtAv1Enc-5eeef79489c86980df49968253b5be77.dll",
+      "libvpl-7122e3918b8fda828a5af6af73ca944b.dll",
+      "libvpx-1-c0f634e6ca42adeec806716d1a9e5c3e.dll",
+      "libwebp-e5d4f9543eae6d381f6212f006b75bdc.dll",
+      "libwebpmux-c7c66c64054d42d6a25d9c92afeb2d3f.dll",
+      "libwinpthread-1-26b1e143f68b103d25cd0ba0a146f5b4.dll",
+      "libx264-165-71900781b680e0e06a1b966b46fee000.dll",
+      "libx265-7e74dd5103fd9dad5114dffeefd474ce.dll",
+      "swresample-6-2f06f0ee7dafc4af6aa424f40df61d57.dll",
+      "swscale-9-23c45a0fb3712fe0e8e3dafd8d2fd7d1.dll",
+      "zlib1-df406c365e4a532adb993bd06f95ca24.dll"
+    ]
+  },
+  {
+    "name": "certifi",
+    "version": "2026.4.22",
+    "file": "certifi-2026.4.22-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/22/30/7cd8fdcdfbc5b869528b079bfb76dcdf6056b1a2097a662e5e8c04f42965/certifi-2026.4.22-py3-none-any.whl",
+    "bytes": 135707,
+    "sha256": "3cb2210c8f88ba2318d29b0388d1023c8492ff72ecdde4ebdaddbb13a31b1c4a",
+    "license": "MPL-2.0",
+    "homepage": "https://pypi.org/project/certifi/2026.4.22/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/certifi-2026.4.22-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "charset-normalizer",
+    "version": "3.4.7",
+    "file": "charset_normalizer-3.4.7-cp314-cp314-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/48/77/72dcb0921b2ce86420b2d79d454c7022bf5be40202a2a07906b9f2a35c97/charset_normalizer-3.4.7-cp314-cp314-win_amd64.whl",
+    "bytes": 159634,
+    "sha256": "92a0a01ead5e668468e952e4238cccd7c537364eb7d851ab144ab6627dbbe12f",
+    "license": "MIT",
+    "homepage": "https://pypi.org/project/charset-normalizer/3.4.7/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/charset-normalizer-3.4.7-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "click",
+    "version": "8.4.1",
+    "file": "click-8.4.1-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/c7/0d/67e5b4109ea4a837e80daa87c2c696711955e40449a97e8926672534def2/click-8.4.1-py3-none-any.whl",
+    "bytes": 116639,
+    "sha256": "482be17c6991b8c19c5429a1e995d9b0efdbb63172824c41f99965dc0ade8ec2",
+    "license": "BSD-3-Clause",
+    "homepage": "https://pypi.org/project/click/8.4.1/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/click-8.4.1-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "colorama",
+    "version": "0.4.6",
+    "file": "colorama-0.4.6-py2.py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl",
+    "bytes": 25335,
+    "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+    "license": "BSD License",
+    "homepage": "https://pypi.org/project/colorama/0.4.6/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/colorama-0.4.6-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "ctranslate2",
+    "version": "4.8.0",
+    "file": "ctranslate2-4.8.0-cp314-cp314-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/ff/11/be1a32f2691c5508db978937f078a296d184debf5ea03c056b2f90b0f66e/ctranslate2-4.8.0-cp314-cp314-win_amd64.whl",
+    "bytes": 19475708,
+    "sha256": "1a758c95aa8f9bdaec476433515a00695b453b1315a0664612fae25b75818d44",
+    "license": "MIT",
+    "homepage": "https://pypi.org/project/ctranslate2/4.8.0/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/ctranslate2-4.8.0-1.txt"
+    ],
+    "dlls": [
+      "ctranslate2.dll",
+      "cudnn64_9.dll",
+      "libiomp5md.dll"
+    ]
+  },
+  {
+    "name": "faster-whisper",
+    "version": "1.2.1",
+    "file": "faster_whisper-1.2.1-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/05/99/49ee85903dee060d9f08297b4a342e5e0bcfca2f027a07b4ee0a38ab13f9/faster_whisper-1.2.1-py3-none-any.whl",
+    "bytes": 1118909,
+    "sha256": "79a66ad50688c0b794dd501dc340a736992a6342f7f95e5811be60b5224a26a7",
+    "license": "MIT",
+    "homepage": "https://pypi.org/project/faster-whisper/1.2.1/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/faster-whisper-1.2.1-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "filelock",
+    "version": "3.29.0",
+    "file": "filelock-3.29.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/81/47/dd9a212ef6e343a6857485ffe25bba537304f1913bdbed446a23f7f592e1/filelock-3.29.0-py3-none-any.whl",
+    "bytes": 39812,
+    "sha256": "96f5f6344709aa1572bbf631c640e4ebeeb519e08da902c39a001882f30ac258",
+    "license": "MIT",
+    "homepage": "https://pypi.org/project/filelock/3.29.0/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/filelock-3.29.0-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "flatbuffers",
+    "version": "25.12.19",
+    "file": "flatbuffers-25.12.19-py2.py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/e8/2d/d2a548598be01649e2d46231d151a6c56d10b964d94043a335ae56ea2d92/flatbuffers-25.12.19-py2.py3-none-any.whl",
+    "bytes": 26661,
+    "sha256": "7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4",
+    "license": "Apache 2.0",
+    "homepage": "https://pypi.org/project/flatbuffers/25.12.19/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/flatbuffers-25.12.19-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "fsspec",
+    "version": "2026.4.0",
+    "file": "fsspec-2026.4.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/d5/0c/043d5e551459da400957a1395e0febbf771446ff34291afcbe3d8be2a279/fsspec-2026.4.0-py3-none-any.whl",
+    "bytes": 203402,
+    "sha256": "11ef7bb35dab8a394fde6e608221d5cf3e8499401c249bebaeaad760a1a8dec2",
+    "license": "BSD-3-Clause",
+    "homepage": "https://pypi.org/project/fsspec/2026.4.0/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/fsspec-2026.4.0-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "h11",
+    "version": "0.16.0",
+    "file": "h11-0.16.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+    "bytes": 37515,
+    "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+    "license": "MIT",
+    "homepage": "https://pypi.org/project/h11/0.16.0/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/h11-0.16.0-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "hf-xet",
+    "version": "1.5.1",
+    "file": "hf_xet-1.5.1-cp37-abi3-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/6d/b6/20f99cfe97cc663a711f7b33cc21d4793e51968e9a26125b4afcd77315ba/hf_xet-1.5.1-cp37-abi3-win_amd64.whl",
+    "bytes": 4026419,
+    "sha256": "f7b3002f95d1c13e24bcb4537baa8f0eb3838957067c91bb4959bc004a6435f5",
+    "license": "Apache-2.0",
+    "homepage": "https://pypi.org/project/hf-xet/1.5.1/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/hf-xet-1.5.1-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "httpcore",
+    "version": "1.0.9",
+    "file": "httpcore-1.0.9-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl",
+    "bytes": 78784,
+    "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55",
+    "license": "BSD-3-Clause",
+    "homepage": "https://pypi.org/project/httpcore/1.0.9/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/httpcore-1.0.9-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "httpx",
+    "version": "0.28.1",
+    "file": "httpx-0.28.1-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/2a/39/e50c7c3a983047577ee07d2a9e53faf5a69493943ec3f6a384bdc792deb2/httpx-0.28.1-py3-none-any.whl",
+    "bytes": 73517,
+    "sha256": "d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad",
+    "license": "BSD-3-Clause",
+    "homepage": "https://pypi.org/project/httpx/0.28.1/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/httpx-0.28.1-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "huggingface_hub",
+    "version": "1.18.0",
+    "file": "huggingface_hub-1.18.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/0b/03/40a05316cb6616e5b7efd7773656441ab04b4b022c2199e79bb4622a92a3/huggingface_hub-1.18.0-py3-none-any.whl",
+    "bytes": 684411,
+    "sha256": "729be4a976fb706dcc02d176bcda8a3f32bdf21a294e8f4b3dda6fbcbc9c1ab1",
+    "license": "Apache-2.0",
+    "homepage": "https://pypi.org/project/huggingface_hub/1.18.0/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/huggingface_hub-1.18.0-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "idna",
+    "version": "3.13",
+    "file": "idna-3.13-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/5d/13/ad7d7ca3808a898b4612b6fe93cde56b53f3034dcde235acb1f0e1df24c6/idna-3.13-py3-none-any.whl",
+    "bytes": 68629,
+    "sha256": "892ea0cde124a99ce773decba204c5552b69c3c67ffd5f232eb7696135bc8bb3",
+    "license": "BSD-3-Clause",
+    "homepage": "https://pypi.org/project/idna/3.13/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/idna-3.13-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "Jinja2",
+    "version": "3.1.6",
+    "file": "jinja2-3.1.6-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl",
+    "bytes": 134899,
+    "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+    "license": "BSD License",
+    "homepage": "https://pypi.org/project/Jinja2/3.1.6/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/Jinja2-3.1.6-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "markdown-it-py",
+    "version": "4.2.0",
+    "file": "markdown_it_py-4.2.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/b3/81/4da04ced5a082363ecfa159c010d200ecbd959ae410c10c0264a38cac0f5/markdown_it_py-4.2.0-py3-none-any.whl",
+    "bytes": 91687,
+    "sha256": "9f7ebbcd14fe59494226453aed97c1070d83f8d24b6fc3a3bcf9a38092641c4a",
+    "license": "MIT License",
+    "homepage": "https://pypi.org/project/markdown-it-py/4.2.0/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/markdown-it-py-4.2.0-1.txt",
+      "licenses/packages/markdown-it-py-4.2.0-2.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "MarkupSafe",
+    "version": "3.0.3",
+    "file": "markupsafe-3.0.3-cp314-cp314-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/28/52/182836104b33b444e400b14f797212f720cbc9ed6ba34c800639d154e821/markupsafe-3.0.3-cp314-cp314-win_amd64.whl",
+    "bytes": 15341,
+    "sha256": "bdc919ead48f234740ad807933cdf545180bfbe9342c2bb451556db2ed958581",
+    "license": "BSD-3-Clause",
+    "homepage": "https://pypi.org/project/MarkupSafe/3.0.3/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/MarkupSafe-3.0.3-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "mdurl",
+    "version": "0.1.2",
+    "file": "mdurl-0.1.2-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl",
+    "bytes": 9979,
+    "sha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8",
+    "license": "MIT License",
+    "homepage": "https://pypi.org/project/mdurl/0.1.2/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/mdurl-0.1.2-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "mpmath",
+    "version": "1.3.0",
+    "file": "mpmath-1.3.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl",
+    "bytes": 536198,
+    "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+    "license": "BSD",
+    "homepage": "https://pypi.org/project/mpmath/1.3.0/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/mpmath-1.3.0-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "networkx",
+    "version": "3.6.1",
+    "file": "networkx-3.6.1-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/9e/c9/b2622292ea83fbb4ec318f5b9ab867d0a28ab43c5717bb85b0a5f6b3b0a4/networkx-3.6.1-py3-none-any.whl",
+    "bytes": 2068504,
+    "sha256": "d47fbf302e7d9cbbb9e2555a0d267983d2aa476bac30e90dfbe5669bd57f3762",
+    "license": "BSD-3-Clause",
+    "homepage": "https://pypi.org/project/networkx/3.6.1/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/networkx-3.6.1-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "numpy",
+    "version": "2.4.4",
+    "file": "numpy-2.4.4-cp314-cp314-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/fa/22/4cc31a62a6c7b74a8730e31a4274c5dc80e005751e277a2ce38e675e4923/numpy-2.4.4-cp314-cp314-win_amd64.whl",
+    "bytes": 12449181,
+    "sha256": "715d1c092715954784bc79e1174fc2a90093dc4dc84ea15eb14dad8abdcdeb74",
+    "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+    "homepage": "https://pypi.org/project/numpy/2.4.4/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/numpy-2.4.4-1.txt",
+      "licenses/packages/numpy-2.4.4-2.txt",
+      "licenses/packages/numpy-2.4.4-3.txt",
+      "licenses/packages/numpy-2.4.4-4.txt",
+      "licenses/packages/numpy-2.4.4-5.txt",
+      "licenses/packages/numpy-2.4.4-6.txt",
+      "licenses/packages/numpy-2.4.4-7.txt",
+      "licenses/packages/numpy-2.4.4-8.txt",
+      "licenses/packages/numpy-2.4.4-9.txt",
+      "licenses/packages/numpy-2.4.4-10.txt",
+      "licenses/packages/numpy-2.4.4-11.txt",
+      "licenses/packages/numpy-2.4.4-12.txt",
+      "licenses/packages/numpy-2.4.4-13.txt",
+      "licenses/packages/numpy-2.4.4-14.txt",
+      "licenses/packages/numpy-2.4.4-15.txt",
+      "licenses/packages/numpy-2.4.4-16.txt",
+      "licenses/packages/numpy-2.4.4-17.txt",
+      "licenses/packages/numpy-2.4.4-18.txt",
+      "licenses/packages/numpy-2.4.4-19.txt"
+    ],
+    "dlls": [
+      "libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+      "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll"
+    ]
+  },
+  {
+    "name": "onnxruntime",
+    "version": "1.25.1",
+    "file": "onnxruntime-1.25.1-cp314-cp314-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/5a/b1/b15db965e6a68bc47ca7eb584de4e6b3d2d2f484d46cc57f715b596f6528/onnxruntime-1.25.1-cp314-cp314-win_amd64.whl",
+    "bytes": 13218513,
+    "sha256": "2affc9d2fd9ab013b9c9637464e649a0cca870d57ae18bfef74180eee65c3369",
+    "license": "MIT License",
+    "homepage": "https://pypi.org/project/onnxruntime/1.25.1/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/onnxruntime-1.25.1-1.txt",
+      "licenses/packages/onnxruntime-1.25.1-2.txt"
+    ],
+    "dlls": [
+      "onnxruntime.dll",
+      "onnxruntime_providers_shared.dll"
+    ]
+  },
+  {
+    "name": "onnxruntime-gpu",
+    "version": "1.25.1",
+    "file": "onnxruntime_gpu-1.25.1-cp314-cp314-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/a5/80/0cfd2fba98eadb39cd71e298aa05a0ab175e4b6c85de50d2cc1a24426816/onnxruntime_gpu-1.25.1-cp314-cp314-win_amd64.whl",
+    "bytes": 224246737,
+    "sha256": "4d69af9d1c4de4a48f3d2a7f5c0d8f25d73febd6f467b02f545c6912005b04e6",
+    "license": "MIT License",
+    "homepage": "https://pypi.org/project/onnxruntime-gpu/1.25.1/",
+    "profile": "gpu",
+    "documents": [
+      "licenses/packages/onnxruntime-gpu-1.25.1-1.txt",
+      "licenses/packages/onnxruntime-gpu-1.25.1-2.txt"
+    ],
+    "dlls": [
+      "onnxruntime.dll",
+      "onnxruntime_providers_cuda.dll",
+      "onnxruntime_providers_shared.dll",
+      "onnxruntime_providers_tensorrt.dll"
+    ]
+  },
+  {
+    "name": "packaging",
+    "version": "26.2",
+    "file": "packaging-26.2-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/df/b2/87e62e8c3e2f4b32e5fe99e0b86d576da1312593b39f47d8ceef365e95ed/packaging-26.2-py3-none-any.whl",
+    "bytes": 100195,
+    "sha256": "5fc45236b9446107ff2415ce77c807cee2862cb6fac22b8a73826d0693b0980e",
+    "license": "Apache-2.0 OR BSD-2-Clause",
+    "homepage": "https://pypi.org/project/packaging/26.2/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/packaging-26.2-1.txt",
+      "licenses/packages/packaging-26.2-2.txt",
+      "licenses/packages/packaging-26.2-3.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "pillow",
+    "version": "12.2.0",
+    "file": "pillow-12.2.0-cp314-cp314-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/cd/8b/601e6566b957ca50e28725cb6c355c59c2c8609751efbecd980db44e0349/pillow-12.2.0-cp314-cp314-win_amd64.whl",
+    "bytes": 7217400,
+    "sha256": "4e6c62e9d237e9b65fac06857d511e90d8461a32adcc1b9065ea0c0fa3a28150",
+    "license": "MIT-CMU",
+    "homepage": "https://pypi.org/project/pillow/12.2.0/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/pillow-12.2.0-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "protobuf",
+    "version": "7.34.1",
+    "file": "protobuf-7.34.1-cp310-abi3-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/4d/87/cb5e585192a22b8bd457df5a2c16a75ea0db9674c3a0a39fc9347d84e075/protobuf-7.34.1-cp310-abi3-win_amd64.whl",
+    "bytes": 437901,
+    "sha256": "e97b55646e6ce5cbb0954a8c28cd39a5869b59090dfaa7df4598a7fba869468c",
+    "license": "3-Clause BSD License",
+    "homepage": "https://pypi.org/project/protobuf/7.34.1/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/protobuf-7.34.1-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "Pygments",
+    "version": "2.20.0",
+    "file": "pygments-2.20.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/f4/7e/a72dd26f3b0f4f2bf1dd8923c85f7ceb43172af56d63c7383eb62b332364/pygments-2.20.0-py3-none-any.whl",
+    "bytes": 1231151,
+    "sha256": "81a9e26dd42fd28a23a2d169d86d7ac03b46e2f8b59ed4698fb4785f946d0176",
+    "license": "BSD-2-Clause",
+    "homepage": "https://pypi.org/project/Pygments/2.20.0/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/Pygments-2.20.0-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "pyjson5",
+    "version": "2.0.1",
+    "file": "pyjson5-2.0.1-cp314-cp314-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/3a/8e/79db426fff3a41610076989d4060cc18a6508ebd3c7877155f6709eea102/pyjson5-2.0.1-cp314-cp314-win_amd64.whl",
+    "bytes": 138408,
+    "sha256": "698c73aacff49ea35bbbf7f700a97785626201ea7aa2e1f1e0a4fe23788c3be2",
+    "license": "MIT OR Apache-2.0",
+    "homepage": "https://pypi.org/project/pyjson5/2.0.1/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/pyjson5-2.0.1-1.txt",
+      "licenses/packages/pyjson5-2.0.1-2.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "pypinyin",
+    "version": "0.55.0",
+    "file": "pypinyin-0.55.0-py2.py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/b9/7b/4cabc76fcc21c3c7d5c671d8783984d30ac9d3bb387c4ba784fca3cdfa3a/pypinyin-0.55.0-py2.py3-none-any.whl",
+    "bytes": 840203,
+    "sha256": "d53b1e8ad2cdb815fb2cb604ed3123372f5a28c6f447571244aca36fc62a286f",
+    "license": "MIT",
+    "homepage": "https://pypi.org/project/pypinyin/0.55.0/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/pypinyin-0.55.0-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "PyYAML",
+    "version": "6.0.3",
+    "file": "pyyaml-6.0.3-cp314-cp314-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/23/20/bb6982b26a40bb43951265ba29d4c246ef0ff59c9fdcdf0ed04e0687de4d/pyyaml-6.0.3-cp314-cp314-win_amd64.whl",
+    "bytes": 156429,
+    "sha256": "4a2e8cebe2ff6ab7d1050ecd59c25d4c8bd7e6f400f5f82b96557ac0abafd0ac",
+    "license": "MIT",
+    "homepage": "https://pypi.org/project/PyYAML/6.0.3/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/PyYAML-6.0.3-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "regex",
+    "version": "2026.5.9",
+    "file": "regex-2026.5.9-cp314-cp314-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/d0/9c/02eebf0be95efe416c664db7fb8b6b05b7a0b06a7544f2884f2558b0526f/regex-2026.5.9-cp314-cp314-win_amd64.whl",
+    "bytes": 280999,
+    "sha256": "ff8d372ac2acdc048d1c19916f27ee61bc5722728458ba6ca5052f2c72d51763",
+    "license": "Apache-2.0 AND CNRI-Python",
+    "homepage": "https://pypi.org/project/regex/2026.5.9/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/regex-2026.5.9-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "requests",
+    "version": "2.33.1",
+    "file": "requests-2.33.1-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/d7/8e/7540e8a2036f79a125c1d2ebadf69ed7901608859186c856fa0388ef4197/requests-2.33.1-py3-none-any.whl",
+    "bytes": 64947,
+    "sha256": "4e6d1ef462f3626a1f0a0a9c42dd93c63bad33f9f1c1937509b8c5c8718ab56a",
+    "license": "Apache-2.0",
+    "homepage": "https://pypi.org/project/requests/2.33.1/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/requests-2.33.1-1.txt",
+      "licenses/packages/requests-2.33.1-2.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "rich",
+    "version": "15.0.0",
+    "file": "rich-15.0.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/82/3b/64d4899d73f91ba49a8c18a8ff3f0ea8f1c1d75481760df8c68ef5235bf5/rich-15.0.0-py3-none-any.whl",
+    "bytes": 310654,
+    "sha256": "33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb",
+    "license": "MIT",
+    "homepage": "https://pypi.org/project/rich/15.0.0/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/rich-15.0.0-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "safetensors",
+    "version": "0.8.0",
+    "file": "safetensors-0.8.0-cp310-abi3-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/1b/6d/3fba214c1e5e0f69991677ec3bc17023f0421776975e1de0c682dca475e2/safetensors-0.8.0-cp310-abi3-win_amd64.whl",
+    "bytes": 355540,
+    "sha256": "096ec1a98435df7beb08853bb5aa9081a84f23d0adc67ed1a0a10550f608373f",
+    "license": "Apache Software License",
+    "homepage": "https://pypi.org/project/safetensors/0.8.0/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/safetensors-0.8.0-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "setuptools",
+    "version": "81.0.0",
+    "file": "setuptools-81.0.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/e1/e3/c164c88b2e5ce7b24d667b9bd83589cf4f3520d97cad01534cd3c4f55fdb/setuptools-81.0.0-py3-none-any.whl",
+    "bytes": 1062021,
+    "sha256": "fdd925d5c5d9f62e4b74b30d6dd7828ce236fd6ed998a08d81de62ce5a6310d6",
+    "license": "MIT",
+    "homepage": "https://pypi.org/project/setuptools/81.0.0/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/setuptools-81.0.0-1.txt",
+      "licenses/packages/setuptools-81.0.0-2.txt",
+      "licenses/packages/setuptools-81.0.0-3.txt",
+      "licenses/packages/setuptools-81.0.0-4.txt",
+      "licenses/packages/setuptools-81.0.0-5.txt",
+      "licenses/packages/setuptools-81.0.0-6.txt",
+      "licenses/packages/setuptools-81.0.0-7.txt",
+      "licenses/packages/setuptools-81.0.0-8.txt",
+      "licenses/packages/setuptools-81.0.0-9.txt",
+      "licenses/packages/setuptools-81.0.0-10.txt",
+      "licenses/packages/setuptools-81.0.0-11.txt",
+      "licenses/packages/setuptools-81.0.0-12.txt",
+      "licenses/packages/setuptools-81.0.0-13.txt",
+      "licenses/packages/setuptools-81.0.0-14.txt",
+      "licenses/packages/setuptools-81.0.0-15.txt",
+      "licenses/packages/setuptools-81.0.0-16.txt",
+      "licenses/packages/setuptools-81.0.0-17.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "shellingham",
+    "version": "1.5.4",
+    "file": "shellingham-1.5.4-py2.py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/e0/f9/0595336914c5619e5f28a1fb793285925a8cd4b432c9da0a987836c7f822/shellingham-1.5.4-py2.py3-none-any.whl",
+    "bytes": 9755,
+    "sha256": "7ecfff8f2fd72616f7481040475a65b2bf8af90a56c89140852d1120324e8686",
+    "license": "ISC License",
+    "homepage": "https://pypi.org/project/shellingham/1.5.4/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/shellingham-1.5.4-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "sniffio",
+    "version": "1.3.1",
+    "file": "sniffio-1.3.1-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/e9/44/75a9c9421471a6c4805dbf2356f7c181a29c1879239abab1ea2cc8f38b40/sniffio-1.3.1-py3-none-any.whl",
+    "bytes": 10235,
+    "sha256": "2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2",
+    "license": "MIT OR Apache-2.0",
+    "homepage": "https://pypi.org/project/sniffio/1.3.1/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/sniffio-1.3.1-1.txt",
+      "licenses/packages/sniffio-1.3.1-2.txt",
+      "licenses/packages/sniffio-1.3.1-3.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "sympy",
+    "version": "1.14.0",
+    "file": "sympy-1.14.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl",
+    "bytes": 6299353,
+    "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+    "license": "BSD",
+    "homepage": "https://pypi.org/project/sympy/1.14.0/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/sympy-1.14.0-1.txt",
+      "licenses/packages/sympy-1.14.0-2.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "tokenizers",
+    "version": "0.22.2",
+    "file": "tokenizers-0.22.2-cp39-abi3-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/65/71/0670843133a43d43070abeb1949abfdef12a86d490bea9cd9e18e37c5ff7/tokenizers-0.22.2-cp39-abi3-win_amd64.whl",
+    "bytes": 2747786,
+    "sha256": "c9ea31edff2968b44a88f97d784c2f16dc0729b8b143ed004699ebca91f05c48",
+    "license": "Apache Software License",
+    "homepage": "https://pypi.org/project/tokenizers/0.22.2/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/tokenizers-0.22.2-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "torch",
+    "version": "2.11.0+cpu",
+    "file": "torch-2.11.0+cpu-cp314-cp314-win_amd64.whl",
+    "url": "https://download-r2.pytorch.org/whl/cpu/torch-2.11.0%2Bcpu-cp314-cp314-win_amd64.whl",
+    "bytes": 116375735,
+    "sha256": "7575af4c9f7f7500ed62b1dafeb069aa0ba35b368a5f09793b3976b3d50f4fe4",
+    "profile": "cpu",
+    "license": "BSD-3-Clause + bundled components",
+    "homepage": "https://pytorch.org/",
+    "documents": [
+      "licenses/packages/torch-2.11.0+cpu-1.txt",
+      "licenses/packages/torch-2.11.0+cpu-2.txt"
+    ],
+    "dlls": [
+      "c10.dll",
+      "libiomp5md.dll",
+      "libiompstubs5md.dll",
+      "shm.dll",
+      "torch.dll",
+      "torch_cpu.dll",
+      "torch_global_deps.dll",
+      "torch_python.dll",
+      "uv.dll"
+    ]
+  },
+  {
+    "name": "torch",
+    "version": "2.11.0+cu128",
+    "file": "torch-2.11.0+cu128-cp314-cp314-win_amd64.whl",
+    "url": "https://download-r2.pytorch.org/whl/cu128/torch-2.11.0%2Bcu128-cp314-cp314-win_amd64.whl",
+    "bytes": 2770971557,
+    "sha256": "d6c21797ff75271b4fbdd905e2d703be4ecea5ea5bbdde4d1c201e9c71bc411d",
+    "profile": "gpu",
+    "license": "BSD-3-Clause + bundled components",
+    "homepage": "https://pytorch.org/",
+    "documents": [
+      "licenses/packages/torch-2.11.0+cu128-1.txt",
+      "licenses/packages/torch-2.11.0+cu128-2.txt"
+    ],
+    "dlls": [
+      "c10.dll",
+      "c10_cuda.dll",
+      "caffe2_nvrtc.dll",
+      "cublas64_12.dll",
+      "cublasLt64_12.dll",
+      "cudart64_12.dll",
+      "cudnn64_9.dll",
+      "cudnn_adv64_9.dll",
+      "cudnn_cnn64_9.dll",
+      "cudnn_engines_precompiled64_9.dll",
+      "cudnn_engines_runtime_compiled64_9.dll",
+      "cudnn_graph64_9.dll",
+      "cudnn_heuristic64_9.dll",
+      "cudnn_ops64_9.dll",
+      "cufft64_11.dll",
+      "cufftw64_11.dll",
+      "cupti64_2025.1.1.dll",
+      "curand64_10.dll",
+      "cusolver64_11.dll",
+      "cusolverMg64_11.dll",
+      "cusparse64_12.dll",
+      "libiomp5md.dll",
+      "libiompstubs5md.dll",
+      "nvJitLink_120_0.dll",
+      "nvToolsExt64_1.dll",
+      "nvperf_host.dll",
+      "nvrtc-builtins64_128.dll",
+      "nvrtc64_120_0.alt.dll",
+      "nvrtc64_120_0.dll",
+      "shm.dll",
+      "torch.dll",
+      "torch_cpu.dll",
+      "torch_cuda.dll",
+      "torch_global_deps.dll",
+      "torch_python.dll",
+      "uv.dll",
+      "zlibwapi.dll"
+    ]
+  },
+  {
+    "name": "tqdm",
+    "version": "4.67.3",
+    "file": "tqdm-4.67.3-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/16/e1/3079a9ff9b8e11b846c6ac5c8b5bfb7ff225eee721825310c91b3b50304f/tqdm-4.67.3-py3-none-any.whl",
+    "bytes": 78374,
+    "sha256": "ee1e4c0e59148062281c49d80b25b67771a127c85fc9676d3be5f243206826bf",
+    "license": "MPL-2.0 AND MIT",
+    "homepage": "https://pypi.org/project/tqdm/4.67.3/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/tqdm-4.67.3-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "transformers",
+    "version": "5.11.0",
+    "file": "transformers-5.11.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/9b/40/30fdefda9b8aff8d36054dbb37d8e1464cc1130c29623403c3c2147bdee1/transformers-5.11.0-py3-none-any.whl",
+    "bytes": 11094597,
+    "sha256": "06d0a34eab529955f8e704b530663c7d6bd6f9c7a9e47a05cddb4a44e7b6566b",
+    "license": "Apache 2.0 License",
+    "homepage": "https://pypi.org/project/transformers/5.11.0/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/transformers-5.11.0-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "typer",
+    "version": "0.25.1",
+    "file": "typer-0.25.1-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/3f/f9/2b3ff4e56e5fa7debfaf9eb135d0da96f3e9a1d5b27222223c7296336e5f/typer-0.25.1-py3-none-any.whl",
+    "bytes": 58409,
+    "sha256": "75caa44ed46a03fb2dab8808753ffacdbfea88495e74c85a28c5eefcf5f39c89",
+    "license": "MIT",
+    "homepage": "https://pypi.org/project/typer/0.25.1/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/typer-0.25.1-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "typing_extensions",
+    "version": "4.15.0",
+    "file": "typing_extensions-4.15.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/18/67/36e9267722cc04a6b9f15c7f3441c2363321a3ea07da7ae0c0707beb2a9c/typing_extensions-4.15.0-py3-none-any.whl",
+    "bytes": 44614,
+    "sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548",
+    "license": "PSF-2.0",
+    "homepage": "https://pypi.org/project/typing_extensions/4.15.0/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/typing_extensions-4.15.0-1.txt"
+    ],
+    "dlls": []
+  },
+  {
+    "name": "urllib3",
+    "version": "2.6.3",
+    "file": "urllib3-2.6.3-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/39/08/aaaad47bc4e9dc8c725e68f9d04865dbcb2052843ff09c97b08904852d84/urllib3-2.6.3-py3-none-any.whl",
+    "bytes": 131584,
+    "sha256": "bf272323e553dfb2e87d9bfd225ca7b0f467b919d7bbd355436d3fd37cb0acd4",
+    "license": "MIT",
+    "homepage": "https://pypi.org/project/urllib3/2.6.3/",
+    "profile": "all",
+    "documents": [
+      "licenses/packages/urllib3-2.6.3-1.txt"
+    ],
+    "dlls": []
+  }
+]

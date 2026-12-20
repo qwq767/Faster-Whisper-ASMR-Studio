@@ -1,0 +1,23 @@
+{
+  "P75": {
+    "copy_sha": "5eaa41da29354a746a812228c2420cc9c4a183a60bb075bc654ec212b7bf8f3e"
+  },
+  "ja": "01041dbc312122f6f0f5ef6dd89f2ad7dc0bba7b746e8e1bc3c4f04f0af0befd",
+  "tracks": "6aab896a35cdb31d82c8cc0e287a7cd93ff0a8c58fc3ca7207cec974d2352877",
+  "engine": {
+    "generation_config.json5": "d802513a62d5013debb4e318642cdbacf9095626cf9a2dc89c0010ddcf5af129",
+    "locales/en-US/messages.json": "b202978ded5705fe41736eabd18d4fc5d3d5ae380b975a0712e662d2954351d5",
+    "locales/zh-CN/messages.json": "e96b30bf4e23cc602396fe96042db9729b0c33e963b335cbff498e26878dc15e",
+    "models/whisper-base/config.json": "a153c53883a6799b6f056b4a8d1a515c9926d03994682ba88a7616618d7da0c1",
+    "models/whisper-base/preprocessor_config.json": "9b5cd03a36fbb8a627c64d98a5b5b126ead95a77720723944487311f0110b666",
+    "models/whisper-base/tokenizer.json": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566",
+    "models/whisper-base/vocab.json": "8f680bba319e01a653d2e8a5dbc17a9157179e0576e6ce74ce0c06356c6e24f9",
+    "models/whisper_vad.onnx": "cd47513515766d57f740e3094440dbbca9ab87e026b9cf21540d7ad588c0e047",
+    "models/whisper_vad_metadata.json": "aeb23b4d032b38e8fe36d6eb350c91f1ae751e0ce11813633ab9533ada4c55b3",
+    "src/faster_whisper_transwithai_chickenrice/__init__.py": "b1f41b5e75183bec1607cf3033f8094d7c3cf7f2d47c2fab2381dd6e27ec3dc0",
+    "src/faster_whisper_transwithai_chickenrice/i18n_modern.py": "e7166b2252595c6896f697b4ee7365b6e3abdc65d907a64ed529fdb41bdd8cd3",
+    "src/faster_whisper_transwithai_chickenrice/infer.py": "e03b0bb27befeea1061e3c2af3de9afd0330e929a70978b60f3c4b81788c09c8",
+    "src/faster_whisper_transwithai_chickenrice/injection.py": "b8dc8eedba9fc568522bc3d91c37e9631a0544fe1733559760ec4d44909dce15",
+    "src/faster_whisper_transwithai_chickenrice/vad_manager.py": "cdc563fed2a5b44133ed7e21d4de10f978703d5646f341237512853f302f5f94"
+  }
+}

@@ -1,0 +1,2 @@
+# P75 merged CT2 | pinned Hugging Face revision | no credentials required
+https://huggingface.co/QAQ0721/whisper-large-v2-translate-zh-asmr-v1.0-ct2/resolve/f77fed96760f2a237a335cbda2b0bd0d86aff1be/model.bin

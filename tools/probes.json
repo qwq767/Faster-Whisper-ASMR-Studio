@@ -1,0 +1,18 @@
+{
+  "PyPI": {
+    "path": "packages/da/42/e921fccf5015463e32a3cf6ee7f980a6ed0f395ceeaa45060b61d86486c2/anyio-4.13.0-py3-none-any.whl",
+    "pin": "0f174cbea14e54883867d8772b4ec2caf8a7e7cfdc5d303686b4b7997df71d7c"
+  },
+  "TorchCPU": {
+    "path": "cpu/torch-2.11.0%2Bcpu-cp314-cp314-win_amd64.whl",
+    "pin": "a8d80508a9cb0760ec30a0c379c65d3e9886b46275cf385abd9f942251648922"
+  },
+  "TorchGPU": {
+    "path": "cu128/torch-2.11.0%2Bcu128-cp314-cp314-win_amd64.whl",
+    "pin": "e39461e36b6e6e9366af8b4dc904d9854ac400caeb403b36e1b982db3651c68b"
+  },
+  "HF": {
+    "path": "TransWithAI/Whisper-Vad-EncDec-ASMR-onnx/resolve/6ac29e2cbf2f4f8e9b639861766a8639dd666e9c/model.onnx",
+    "pin": "aca7b179062cff1460dd291a465a6b101fb5fb8e5881fd0a3fab92e22d8ef440"
+  }
+}

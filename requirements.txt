@@ -1,0 +1,2 @@
+# Documentation only. Use the launcher; do not install into system Python.
+# Exact CPU/CUDA 12.8 Windows wheels and SHA-256 digests: tools/packages.lock.json

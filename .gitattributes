@@ -1,0 +1,4 @@
+# Pinned runtime sources are checked byte-for-byte, including on Windows.
+* -text
+*.png binary
+*.ico binary
