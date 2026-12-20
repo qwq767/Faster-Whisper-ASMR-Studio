@@ -2,6 +2,8 @@
 
 **在 Windows 上把日语音声和视频翻译成中文字幕。** 拖入文件或文件夹，翻译时就能看到带时间戳的中文。音频默认导出 LRC，视频生成同名外挂 SRT，不改写原视频。
 
+**支持成人向内容（NSFW / 18+）**：可在本机将成人向日语 ASMR 音声及视频中的日语对白翻译为中文字幕。视频仅处理音轨，不分析画面。请仅处理你有权使用的合法内容。
+
 [快速开始](#快速开始) · [图文教程](docs/guide.md) · [P75 模型仓库](https://huggingface.co/QAQ0721/whisper-large-v2-translate-zh-asmr-v1.0-ct2) · [常见问题](docs/guide.md#常见问题) · [第三方组件](THIRD_PARTY.md)
 
 ![工作台实时字幕预览：左侧为中文和起止时间，右侧为运行模式，下方为进度和预计剩余时间](docs/images/translate.png)
@@ -9,12 +11,16 @@
 *截图来自实际工作台，使用虚构文件名和示例对白展示布局，不是评测样本。*
 
 > [!IMPORTANT]
-> **软件仍为私有预览版，Release 尚未发布。** P75 已在 Hugging Face 公开。首次配置会自动下载并验证固定版本的权重，无需账号、令牌或手动合并。源码不含权重和运行库。
+> **v0.1.0-rc.2 · Windows x64 候选版**。首次启动需要联网下载并校验 P75 模型和运行依赖，无需登录 Hugging Face。主权重约 2.88 GiB，未包含在下载包中。
 
 ## 快速开始
 
+**直接运行（推荐）**：在 [Releases](https://github.com/qwq767/Faster-Whisper-ASMR-Studio/releases) 中选择文件名以 `Windows-x64.zip` 结尾的轻量包，完整解压到可写目录，双击 `Faster-Whisper-ASMR-Studio.exe`。无需自行编译。程序尚未签名，运行前请用同一版本的 `SHA256SUMS.txt` 核对压缩包。
+
+**从源码构建**：使用源码包或 GitHub 的 **Code → Download ZIP**，按以下步骤操作。
+
 1. **准备环境。** Windows 10/11 x64，Python 3.14 x64（含 `py` 启动器）、.NET Framework 4.8 和 VC++ x64 运行库。建议 CPU 预留 8 GiB、GPU 预留 16 GiB。
-2. **构建工作台。** 在 GitHub 的 **Code → Download ZIP** 下载并完整解压。进入包含 `setup.cmd` 的目录，双击它，成功后运行 `Faster-Whisper-ASMR-Studio.exe`。这一步只编译启动器，不会自动启动翻译。
+2. **构建工作台。** 完整解压源码。进入包含 `setup.cmd` 的目录，双击它，成功后运行 `Faster-Whisper-ASMR-Studio.exe`。这一步只编译启动器，不会自动启动翻译。
 3. **自动配置 P75。** 首次运行保持联网，等待程序下载并校验模型和依赖。若网络中断，可重试「配置与修复」，或从[指定版本的文件页](https://huggingface.co/QAQ0721/whisper-large-v2-translate-zh-asmr-v1.0-ct2/blob/f77fed96760f2a237a335cbda2b0bd0d86aff1be/model.bin)下载 `model.bin` 后点击 **导入 P75**。
 4. **开始翻译。** 拖入一段日语音频或视频，保持 **自动选择**，点击 **开始翻译**。完成后点 **打开输出目录**。
 
